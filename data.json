@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T05:01:05.597849Z",
-  "score": 19.9,
+  "generated_at": "2026-11-29T14:03:08.542778Z",
+  "score": 22.0,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "probably venus",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 3.3,
-    "d24h": -13.5,
+    "d1h": 3.9,
+    "d24h": 4.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,9 +21,9 @@
     "solar_flares": 2.5,
     "asteroid_approach": 3.6,
     "search_interest": 1.0,
-    "space_weather_alerts": 3.6,
-    "seismic": 3.4,
-    "alien_variance": 1.3
+    "space_weather_alerts": 4.8,
+    "seismic": 2.5,
+    "alien_variance": 3.7
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,10 +31,9 @@
     "day": 168,
     "date": "29.11.2026",
     "declassified": "29.11.26",
-    "generated_utc": "05:01",
+    "generated_utc": "14:03",
     "top_drivers": [
-      "A Christmas book that gives back",
-      "NOAA space-weather alerts active: 3",
+      "NOAA space-weather alerts active: 4",
       "Wikipedia UFO pageviews +6% above baseline",
       "NEO 480883 (2001 YE4) passing Earth at 27.8 lunar distances"
     ],
@@ -42,80 +41,26 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 15.4,
-    "baseline_recent": 15.1,
+    "live_signal": 18.1,
+    "baseline_recent": 15.2,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
-    "closest_asteroid_ld": 27.805097211,
+    "closest_asteroid_ld": 27.8050974444,
     "asteroid_name": "480883 (2001 YE4)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
     "wiki_spike_pct": 6.22123265507199,
-    "earthquakes_24h": 5,
-    "max_quake_mag_24h": 6.7,
-    "swpc_alerts_24h": 3
+    "earthquakes_24h": 3,
+    "max_quake_mag_24h": 5.01,
+    "swpc_alerts_24h": 4
   },
   "ticker": [
     {
-      "type": "news",
-      "text": "A Christmas book that gives back",
-      "source": "beenews.com",
-      "url": "https://www.beenews.com/ken_ton_bee/ken_ton_bee/news/a-christmas-book-that-gives-back/article_57763525-0d9c-49cf-b80d-4353cfbdb613.html"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=kttekehr0kfvk6393qq2n8d5t6"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=ke9vt3d4b9kinuij352fvp27e7"
-    },
-    {
-      "type": "news",
-      "text": "Howard le Canard , cet ovni de Marvel qui m\u00e9rite un retour dans le MCU",
-      "source": "24matins.fr",
-      "url": "https://www.24matins.fr/howard-le-canard-cet-ovni-de-marvel-qui-merite-un-retour-dans-le-mcu-1424927"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=lojtmakjhq14id6ot0dcn707g5"
-    },
-    {
-      "type": "news",
-      "text": "10 Mysterious Anomalies",
-      "source": "listverse.com",
-      "url": "https://listverse.com/2013/05/03/10-mysterious-anomalies/"
-    },
-    {
-      "type": "news",
-      "text": "Cuore mio dal 3 dicembre il nuovo podcast original Raiplay Sound",
-      "source": "zazoom.it",
-      "url": "https://www.zazoom.it/2026-11-28/cuore-mio-dal-3-dicembre-il-nuovo-podcast-original-raiplay-sound/19989011/"
-    },
-    {
-      "type": "news",
-      "text": " \u00ab \u041e\u043d\u0438 \u0433\u043e\u0442\u043e\u0432\u044f\u0442\u0441\u044f \u0440\u0430\u0441\u043a\u0440\u044b\u0442\u044c \u0441\u0435\u0431\u044f \u00bb: \u0430\u043c\u0435\u0440\u0438\u043a\u0430\u043d\u0441\u043a\u0438\u0435 \u043f\u0430\u0441\u0442\u043e\u0440\u044b \u0437\u0430\u044f\u0432\u0438\u043b\u0438 \u043e \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0439 \u0432\u0441\u0442\u0440\u0435\u0447\u0435 \u0447\u0435\u043b\u043e\u0432\u0435\u0447\u0435\u0441\u0442\u0432\u0430 \u0441 \u0432\u043d\u0435\u0437\u0435\u043c\u043d\u044b\u043c\u0438 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0430\u043c\u0438",
-      "source": "abnews.ru",
-      "url": "https://abnews.ru/news/2026/11/28/tajna-nlo-amerikanskie-pastory-nazvali-2027-god-perelomnym"
-    },
-    {
-      "type": "news",
-      "text": "Netflix : les meilleures s\u00e9ries comiques de la plateforme pour vous redonner le sourire",
-      "source": "numerama.com",
-      "url": "https://www.numerama.com/pop-culture/2383695-netflix-les-meilleures-series-comiques-de-la-plateforme-pour-vous-redonner-le-sourire.html"
-    },
-    {
-      "type": "news",
-      "text": "12 k\u00fcl\u00f6nleges Easter egg a GTA VI - ban",
-      "source": "blikk.hu",
-      "url": "https://www.blikk.hu/ferfiaknak/tech/gta-vi-easter-eggek-rejtett-titkok-brian-oconnor-bigfoot-dexter/vdpv1lw"
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3779\r Issue Time: 2026 Nov 29 1338 UTC\r \r ALERT: Electron 2MeV Integral Flux exceeded 1,0",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "swpc",
@@ -126,12 +71,6 @@
     {
       "type": "swpc",
       "text": "Space Weather Message Code: WARK04\r Serial Number: 5459\r Issue Time: 2026 Nov 28 1925 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK05\r Serial Number: 2277\r Issue Time: 2026 Nov 28 1925 UTC\r \r WARNING: Geomagnetic K-index of 5 expected  Val",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -155,13 +94,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T03:55:11.529902Z",
-      "score": 15.8,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.5
-    },
     {
       "ts": "2026-08-22T04:26:17.201021Z",
       "score": 16.5,
@@ -4858,6 +4790,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 15.4
+    },
+    {
+      "ts": "2026-11-29T14:03:08.464974Z",
+      "score": 22.0,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 18.1
     }
   ],
   "sources": [
