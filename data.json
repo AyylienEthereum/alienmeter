@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T02:58:40.640267Z",
-  "score": 16.5,
+  "generated_at": "2026-11-30T13:02:33.010550Z",
+  "score": 19.8,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "probably venus",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -4.8,
-    "d24h": -1.5,
+    "d1h": -0.1,
+    "d24h": 1.5,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -20,10 +20,10 @@
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
     "asteroid_approach": 3.6,
-    "search_interest": 1.0,
-    "space_weather_alerts": 1.2,
-    "seismic": 2.0,
-    "alien_variance": 0.7
+    "search_interest": 1.4,
+    "space_weather_alerts": 2.4,
+    "seismic": 3.7,
+    "alien_variance": 1.6
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,17 @@
     "day": 169,
     "date": "30.11.2026",
     "declassified": "30.11.26",
-    "generated_utc": "02:58",
+    "generated_utc": "13:02",
     "top_drivers": [
-      "NOAA space-weather alerts active: 1",
-      "Wikipedia UFO pageviews +6% above baseline",
+      "NOAA space-weather alerts active: 2",
+      "Wikipedia UFO pageviews +9% above baseline",
       "NEO 480883 (2001 YE4) passing Earth at 27.8 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 11.0,
+    "live_signal": 15.2,
     "baseline_recent": 15.2,
     "score_gain": 1.3,
     "kp": null,
@@ -50,12 +50,18 @@
     "asteroid_name": "480883 (2001 YE4)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": 6.4314750290360045,
+    "wiki_spike_pct": 8.507216913025216,
     "earthquakes_24h": 1,
-    "max_quake_mag_24h": 3.95,
-    "swpc_alerts_24h": 1
+    "max_quake_mag_24h": 7.4,
+    "swpc_alerts_24h": 2
   },
   "ticker": [
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3780\r Issue Time: 2026 Nov 30 0951 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3779\r Issue Time: 2026 Nov 29 1338 UTC\r \r ALERT: Electron 2MeV Integral Flux exceeded 1,0",
@@ -64,7 +70,7 @@
     },
     {
       "type": "seismic",
-      "text": "Significant seismic event: 5 km WSW of Hermosa Beach, CA",
+      "text": "Significant seismic event: 295 km ESE of Attu Station, Alaska",
       "source": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/map/"
     },
@@ -76,13 +82,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T05:29:46.534979Z",
-      "score": 17.5,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 11.7
-    },
     {
       "ts": "2026-08-22T05:54:37.954406Z",
       "score": 16.1,
@@ -4779,6 +4778,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 11.0
+    },
+    {
+      "ts": "2026-11-30T13:02:32.925482Z",
+      "score": 19.8,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 15.2
     }
   ],
   "sources": [
