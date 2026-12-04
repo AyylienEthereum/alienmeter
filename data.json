@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T09:53:05.918530Z",
-  "score": 22.6,
+  "generated_at": "2026-12-04T18:37:30.208524Z",
+  "score": 18.8,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "weather balloon energy",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 4.8,
-    "d24h": 3.5,
+    "d1h": 0.6,
+    "d24h": -0.1,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,9 +21,9 @@
     "solar_flares": 2.5,
     "asteroid_approach": 7.5,
     "search_interest": 0.2,
-    "space_weather_alerts": 2.4,
+    "space_weather_alerts": 1.2,
     "seismic": 2.0,
-    "alien_variance": 3.9
+    "alien_variance": 0.2
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,18 @@
     "day": 173,
     "date": "04.12.2026",
     "declassified": "04.12.26",
-    "generated_utc": "09:53",
+    "generated_utc": "18:37",
     "top_drivers": [
-      "NOAA space-weather alerts active: 2",
+      "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "NOAA space-weather alerts active: 1",
       "NEO (2019 XF2) passing Earth at 3.1 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 18.5,
-    "baseline_recent": 15.6,
+    "live_signal": 13.6,
+    "baseline_recent": 15.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -52,18 +53,54 @@
     "wiki_spike_pct": 1.1720923094630697,
     "earthquakes_24h": 1,
     "max_quake_mag_24h": 4.01,
-    "swpc_alerts_24h": 2
+    "swpc_alerts_24h": 1
   },
   "ticker": [
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5460\r Issue Time: 2026 Dec 04 0430 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=bo2960cq84heqj7a84hllh5jr7"
+    },
+    {
+      "type": "news",
+      "text": "Seinfeld Trivia w / Comedian Steve Hytner @ The Box 2 . 0",
+      "source": "hamlethub.com",
+      "url": "https://www.hamlethub.com/events/seinfeld-trivia-w-comedian-steve-hytner-the-box-2-0-2026-12-03"
+    },
+    {
+      "type": "news",
+      "text": "Nordeste sobrenatural",
+      "source": "cartacapital.com.br",
+      "url": "https://www.cartacapital.com.br/cultura/nordeste-sobrenatural/"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=gagf5seiuh134igg0jrp1udge6"
+    },
+    {
+      "type": "news",
+      "text": "Skyline Festival announces 2027 lineup with Honey Dijon , Kerri Chandler and more",
+      "source": "dailybreeze.com",
+      "url": "https://www.dailybreeze.com/2026/12/02/skyline-festival-announces-2027-lineup-with-honey-dijon-kerri-chandler-and-more/"
+    },
+    {
+      "type": "news",
+      "text": "Evacuations underway after Sandy Springs apartment complex catches fire",
+      "source": "atlantanewsfirst.com",
+      "url": "https://www.atlantanewsfirst.com/2026/12/02/evacuations-underway-after-sandy-springs-apartment-complex-catches-fire/"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=dhrk5n5278uvaiobglur297ei0"
     },
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3783\r Issue Time: 2026 Dec 03 1209 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5460\r Issue Time: 2026 Dec 04 0430 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -81,13 +118,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T08:46:14.826192Z",
-      "score": 18.2,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 12.6
-    },
     {
       "ts": "2026-08-22T09:21:09.071830Z",
       "score": 17.0,
@@ -4784,6 +4814,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 18.5
+    },
+    {
+      "ts": "2026-12-04T18:37:30.138929Z",
+      "score": 18.8,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 13.6
     }
   ],
   "sources": [
