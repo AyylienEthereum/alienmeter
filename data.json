@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T18:58:45.982979Z",
-  "score": 18.3,
+  "generated_at": "2026-12-04T09:53:05.918530Z",
+  "score": 22.6,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "probably venus",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -1.5,
-    "d24h": 1.5,
+    "d1h": 4.8,
+    "d24h": 3.5,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -20,47 +20,58 @@
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
     "asteroid_approach": 7.5,
-    "search_interest": 1.2,
-    "space_weather_alerts": 1.2,
-    "seismic": 0.0,
-    "alien_variance": 0.7
+    "search_interest": 0.2,
+    "space_weather_alerts": 2.4,
+    "seismic": 2.0,
+    "alien_variance": 3.9
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 172,
-    "day": 172,
-    "date": "03.12.2026",
-    "declassified": "03.12.26",
-    "generated_utc": "18:58",
+    "number": 173,
+    "day": 173,
+    "date": "04.12.2026",
+    "declassified": "04.12.26",
+    "generated_utc": "09:53",
     "top_drivers": [
-      "NOAA space-weather alerts active: 1",
-      "Wikipedia UFO pageviews +7% above baseline",
+      "NOAA space-weather alerts active: 2",
       "NEO (2019 XF2) passing Earth at 3.1 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 13.1,
-    "baseline_recent": 15.5,
+    "live_signal": 18.5,
+    "baseline_recent": 15.6,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 3.0940529404,
     "asteroid_name": "(2019 XF2)",
-    "gdelt_spike_pct": -78.87058231668972,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": 7.225793423753919,
-    "earthquakes_24h": 0,
-    "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 1
+    "wiki_spike_pct": 1.1720923094630697,
+    "earthquakes_24h": 1,
+    "max_quake_mag_24h": 4.01,
+    "swpc_alerts_24h": 2
   },
   "ticker": [
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5460\r Issue Time: 2026 Dec 04 0430 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3783\r Issue Time: 2026 Dec 03 1209 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "seismic",
+      "text": "Significant seismic event: 7 km WSW of Manhattan Beach, CA",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/map/"
     },
     {
       "type": "neo",
@@ -70,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T08:02:55.316374Z",
-      "score": 19.3,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 13.9
-    },
     {
       "ts": "2026-08-22T08:46:14.826192Z",
       "score": 18.2,
@@ -4773,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 13.1
+    },
+    {
+      "ts": "2026-12-04T09:53:05.859229Z",
+      "score": 22.6,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 18.5
     }
   ],
   "sources": [
