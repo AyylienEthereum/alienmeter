@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T01:23:10.842208Z",
-  "score": 18.6,
+  "generated_at": "2026-12-05T09:27:36.099036Z",
+  "score": 17.6,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -4.7,
-    "d24h": 1.5,
+    "d1h": -0.7,
+    "d24h": 0.3,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,9 +21,9 @@
     "solar_flares": 2.5,
     "asteroid_approach": 3.7,
     "search_interest": 0.1,
-    "space_weather_alerts": 2.4,
+    "space_weather_alerts": 1.2,
     "seismic": 3.2,
-    "alien_variance": 1.5
+    "alien_variance": 1.4
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,70 +31,33 @@
     "day": 174,
     "date": "05.12.2026",
     "declassified": "05.12.26",
-    "generated_utc": "01:23",
+    "generated_utc": "09:27",
     "top_drivers": [
-      "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "NOAA space-weather alerts active: 2",
+      "NOAA space-weather alerts active: 1",
       "NEO (2019 VS5) passing Earth at 26.8 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 13.4,
+    "live_signal": 12.1,
     "baseline_recent": 15.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 26.8376836583,
     "asteroid_name": "(2019 VS5)",
-    "gdelt_spike_pct": null,
+    "gdelt_spike_pct": -75.1852490091332,
     "x_last_hour": 0,
     "wiki_spike_pct": 0.9189839214929375,
     "earthquakes_24h": 1,
     "max_quake_mag_24h": 6.4,
-    "swpc_alerts_24h": 2
+    "swpc_alerts_24h": 1
   },
   "ticker": [
     {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=bo2960cq84heqj7a84hllh5jr7"
-    },
-    {
-      "type": "news",
-      "text": "Seinfeld Trivia w / Comedian Steve Hytner @ The Box 2 . 0",
-      "source": "hamlethub.com",
-      "url": "https://www.hamlethub.com/events/seinfeld-trivia-w-comedian-steve-hytner-the-box-2-0-2026-12-03"
-    },
-    {
-      "type": "news",
-      "text": "Nordeste sobrenatural",
-      "source": "cartacapital.com.br",
-      "url": "https://www.cartacapital.com.br/cultura/nordeste-sobrenatural/"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=gagf5seiuh134igg0jrp1udge6"
-    },
-    {
-      "type": "news",
-      "text": "Skyline Festival announces 2027 lineup with Honey Dijon , Kerri Chandler and more",
-      "source": "dailybreeze.com",
-      "url": "https://www.dailybreeze.com/2026/12/02/skyline-festival-announces-2027-lineup-with-honey-dijon-kerri-chandler-and-more/"
-    },
-    {
       "type": "swpc",
       "text": "Space Weather Message Code: WARK04\r Serial Number: 5461\r Issue Time: 2026 Dec 04 2313 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5460\r Issue Time: 2026 Dec 04 0430 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -112,13 +75,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T09:49:57.857976Z",
-      "score": 16.4,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 10.3
-    },
     {
       "ts": "2026-08-22T10:17:25.694954Z",
       "score": 18.3,
@@ -4815,6 +4771,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 13.4
+    },
+    {
+      "ts": "2026-12-05T09:27:36.030734Z",
+      "score": 17.6,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 12.1
     }
   ],
   "sources": [
