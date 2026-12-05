@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T09:27:36.099036Z",
-  "score": 17.6,
+  "generated_at": "2026-12-05T18:19:00.305194Z",
+  "score": 18.1,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "weather balloon energy",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -0.7,
-    "d24h": 0.3,
+    "d1h": -4.5,
+    "d24h": -3.3,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -20,10 +20,10 @@
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
     "asteroid_approach": 3.7,
-    "search_interest": 0.1,
+    "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 3.2,
-    "alien_variance": 1.4
+    "alien_variance": 2.2
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,7 +31,7 @@
     "day": 174,
     "date": "05.12.2026",
     "declassified": "05.12.26",
-    "generated_utc": "09:27",
+    "generated_utc": "18:19",
     "top_drivers": [
       "NOAA space-weather alerts active: 1",
       "NEO (2019 VS5) passing Earth at 26.8 lunar distances"
@@ -40,16 +40,16 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 12.1,
-    "baseline_recent": 15.7,
+    "live_signal": 12.8,
+    "baseline_recent": 15.6,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 26.8376836583,
     "asteroid_name": "(2019 VS5)",
-    "gdelt_spike_pct": -75.1852490091332,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": 0.9189839214929375,
+    "wiki_spike_pct": 0.29985222593649496,
     "earthquakes_24h": 1,
     "max_quake_mag_24h": 6.4,
     "swpc_alerts_24h": 1
@@ -75,13 +75,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T10:17:25.694954Z",
-      "score": 18.3,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 12.7
-    },
     {
       "ts": "2026-08-22T10:47:44.572237Z",
       "score": 15.5,
@@ -4778,6 +4771,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 12.1
+    },
+    {
+      "ts": "2026-12-05T18:19:00.250373Z",
+      "score": 18.1,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 12.8
     }
   ],
   "sources": [
