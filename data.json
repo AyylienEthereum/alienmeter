@@ -1,87 +1,81 @@
 {
-  "generated_at": "2026-12-05T18:19:00.305194Z",
-  "score": 18.1,
+  "generated_at": "2026-12-06T00:23:26.164512Z",
+  "score": 18.0,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "probably venus",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -4.5,
-    "d24h": -3.3,
+    "d1h": -0.8,
+    "d24h": -2.5,
     "peak90": 64.4
   },
   "contributing_factors": {
     "news_velocity": 0.0,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
-    "solar_flares": 2.5,
-    "asteroid_approach": 3.7,
+    "solar_flares": 5.0,
+    "asteroid_approach": 5.7,
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
-    "seismic": 3.2,
-    "alien_variance": 2.2
+    "seismic": 0.0,
+    "alien_variance": 0.9
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 174,
-    "day": 174,
-    "date": "05.12.2026",
-    "declassified": "05.12.26",
-    "generated_utc": "18:19",
+    "number": 175,
+    "day": 175,
+    "date": "06.12.2026",
+    "declassified": "06.12.26",
+    "generated_utc": "00:23",
     "top_drivers": [
+      "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
       "NOAA space-weather alerts active: 1",
-      "NEO (2019 VS5) passing Earth at 26.8 lunar distances"
+      "NEO (2016 NV) passing Earth at 14.2 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
     "live_signal": 12.8,
-    "baseline_recent": 15.6,
+    "baseline_recent": 15.4,
     "score_gain": 1.3,
     "kp": null,
-    "xray_class": "B",
-    "closest_asteroid_ld": 26.8376836583,
-    "asteroid_name": "(2019 VS5)",
+    "xray_class": "C",
+    "closest_asteroid_ld": 14.2444764546,
+    "asteroid_name": "(2016 NV)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": 0.29985222593649496,
-    "earthquakes_24h": 1,
-    "max_quake_mag_24h": 6.4,
+    "wiki_spike_pct": -0.19887468433567126,
+    "earthquakes_24h": 0,
+    "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
   },
   "ticker": [
     {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=bo2960cq84heqj7a84hllh5jr7"
+    },
+    {
       "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5461\r Issue Time: 2026 Dec 04 2313 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5462\r Issue Time: 2026 Dec 05 2211 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
-      "type": "seismic",
-      "text": "Significant seismic event: Fiji region",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/map/"
-    },
-    {
       "type": "neo",
-      "text": "NEO (2019 VS5) passing at 26.84 LD (~136m, 15.0 km/s)",
+      "text": "NEO (2016 NV) passing at 14.24 LD (~634m, 10.4 km/s) \u2014 PHA",
       "source": "NASA NeoWs",
       "url": "https://cneos.jpl.nasa.gov/ca/"
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T10:47:44.572237Z",
-      "score": 15.5,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.1
-    },
     {
       "ts": "2026-08-22T11:15:26.240682Z",
       "score": 17.0,
@@ -4775,6 +4769,13 @@
     {
       "ts": "2026-12-05T18:19:00.250373Z",
       "score": 18.1,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 12.8
+    },
+    {
+      "ts": "2026-12-06T00:23:26.078756Z",
+      "score": 18.0,
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 12.8
