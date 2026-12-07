@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T23:02:28.499106Z",
-  "score": 18.2,
+  "generated_at": "2026-12-07T04:14:22.949279Z",
+  "score": 16.4,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "probably venus",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 0.1,
-    "d24h": -1.2,
+    "d1h": -1.6,
+    "d24h": -2.8,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,15 +23,15 @@
     "search_interest": 0.0,
     "space_weather_alerts": 2.4,
     "seismic": 0.0,
-    "alien_variance": 2.6
+    "alien_variance": 0.2
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 175,
-    "day": 175,
-    "date": "06.12.2026",
-    "declassified": "06.12.26",
-    "generated_utc": "23:02",
+    "number": 176,
+    "day": 176,
+    "date": "07.12.2026",
+    "declassified": "07.12.26",
+    "generated_utc": "04:14",
     "top_drivers": [
       "NOAA space-weather alerts active: 2",
       "NEO (2016 NV) passing Earth at 14.2 lunar distances"
@@ -40,8 +40,8 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 13.2,
-    "baseline_recent": 15.3,
+    "live_signal": 10.8,
+    "baseline_recent": 15.2,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -49,7 +49,7 @@
     "asteroid_name": "(2016 NV)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -4.860707929226119,
+    "wiki_spike_pct": -5.541902946586872,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 2
@@ -75,13 +75,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T12:32:27.109504Z",
-      "score": 14.4,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 7.7
-    },
     {
       "ts": "2026-08-22T13:18:22.627153Z",
       "score": 14.0,
@@ -4778,6 +4771,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 13.2
+    },
+    {
+      "ts": "2026-12-07T04:14:22.864333Z",
+      "score": 16.4,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 10.8
     }
   ],
   "sources": [
