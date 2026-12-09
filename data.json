@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-09T01:38:07.113184Z",
-  "score": 16.7,
+  "generated_at": "2026-12-09T13:38:45.868136Z",
+  "score": 32.4,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
-    "index": 1,
-    "color": "#5DD49C",
-    "emoji": "\ud83d\udfe2",
-    "min": 15
+    "name": "THAT'S WEIRD",
+    "flavor": "that's... unusual",
+    "index": 2,
+    "color": "#FFE066",
+    "emoji": "\ud83d\udfe1",
+    "min": 30
   },
   "deltas": {
-    "d1h": 0.3,
-    "d24h": -14.6,
+    "d1h": 15.5,
+    "d24h": -20.8,
     "peak90": 64.4
   },
   "contributing_factors": {
-    "news_velocity": 0.0,
+    "news_velocity": 20.3,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
     "asteroid_approach": 4.2,
-    "search_interest": 0.2,
+    "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 3.4
+    "alien_variance": 3.5
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,26 +31,27 @@
     "day": 178,
     "date": "09.12.2026",
     "declassified": "09.12.26",
-    "generated_utc": "01:38",
+    "generated_utc": "13:38",
     "top_drivers": [
-      "Silent Triangle Sightings Reported in Towns Across Illinois",
+      "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
+      "News velocity +85% vs 7-day baseline (GDELT)",
       "NOAA space-weather alerts active: 1",
       "NEO 494690 (2004 JQ1) passing Earth at 23.5 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "A handful of signals are running above baseline. Nothing definitive, but the needle is twitching. Worth keeping an eye on the sky tonight.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 11.5,
-    "baseline_recent": 14.9,
+    "live_signal": 31.7,
+    "baseline_recent": 14.8,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 23.5081553251,
     "asteroid_name": "494690 (2004 JQ1)",
-    "gdelt_spike_pct": null,
+    "gdelt_spike_pct": 84.62476057809508,
     "x_last_hour": 0,
-    "wiki_spike_pct": 1.3853754940711485,
+    "wiki_spike_pct": -6.1945043823636174,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
@@ -58,19 +59,19 @@
   "ticker": [
     {
       "type": "news",
+      "text": "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
+      "source": "zazoom.it",
+      "url": "https://www.zazoom.it/2026-12-09/si-apre-il-portellone-del-bus-studentessa-di-21-anni-cade-e-viene-investita/20031964/"
+    },
+    {
+      "type": "news",
       "text": "Silent Triangle Sightings Reported in Towns Across Illinois",
       "source": "101theeagle.com",
       "url": "https://101theeagle.com/illinois-triangle-objects-sightings/"
     },
     {
-      "type": "news",
-      "text": "Kone kuin ufo koristaa Kuoman uutta tehdasta M\u00e4ntyharjussa \u2013  N\u00e4iss\u00e4 tiloissa voimme kasvaa  ",
-      "source": "itahame.fi",
-      "url": "https://www.itahame.fi/paikalliset/10019095"
-    },
-    {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3786\r Issue Time: 2026 Dec 08 0507 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3787\r Issue Time: 2026 Dec 09 0508 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -82,13 +83,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T14:58:13.665845Z",
-      "score": 15.4,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.1
-    },
     {
       "ts": "2026-08-22T15:20:19.696857Z",
       "score": 12.9,
@@ -4785,6 +4779,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 11.5
+    },
+    {
+      "ts": "2026-12-09T13:38:45.799577Z",
+      "score": 32.4,
+      "band": "THAT'S WEIRD",
+      "i": 2,
+      "live": 31.7
     }
   ],
   "sources": [
