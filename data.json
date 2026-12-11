@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T20:13:20.869587Z",
+  "generated_at": "2026-12-11T10:15:09.547632Z",
   "score": 18.8,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "probably venus",
+    "flavor": "weather balloon energy",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -0.7,
-    "d24h": -4.2,
+    "d1h": 2.1,
+    "d24h": -14.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -20,20 +20,19 @@
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
     "asteroid_approach": 7.3,
-    "search_interest": 0.0,
+    "search_interest": 0.2,
     "space_weather_alerts": 1.2,
-    "seismic": 0.0,
-    "alien_variance": 3.1
+    "seismic": 2.6,
+    "alien_variance": 0.3
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 179,
-    "day": 179,
-    "date": "10.12.2026",
-    "declassified": "10.12.26",
-    "generated_utc": "20:13",
+    "number": 180,
+    "day": 180,
+    "date": "11.12.2026",
+    "declassified": "11.12.26",
+    "generated_utc": "10:15",
     "top_drivers": [
-      "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
       "NOAA space-weather alerts active: 1",
       "NEO (2010 VQ) passing Earth at 4.6 lunar distances"
     ],
@@ -42,31 +41,31 @@
   },
   "raw": {
     "live_signal": 14.1,
-    "baseline_recent": 14.9,
+    "baseline_recent": 15.0,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 4.5572098436,
     "asteroid_name": "(2010 VQ)",
-    "gdelt_spike_pct": -54.983922829581985,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -4.057825806913333,
-    "earthquakes_24h": 0,
-    "max_quake_mag_24h": 0,
+    "wiki_spike_pct": 1.425428106763604,
+    "earthquakes_24h": 1,
+    "max_quake_mag_24h": 5.2,
     "swpc_alerts_24h": 1
   },
   "ticker": [
     {
-      "type": "news",
-      "text": "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
-      "source": "zazoom.it",
-      "url": "https://www.zazoom.it/2026-12-09/si-apre-il-portellone-del-bus-studentessa-di-21-anni-cade-e-viene-investita/20031964/"
-    },
-    {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3788\r Issue Time: 2026 Dec 10 0834 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3789\r Issue Time: 2026 Dec 11 0948 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "seismic",
+      "text": "Significant seismic event: 8 km NNW of Minto, Alaska",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/map/"
     },
     {
       "type": "neo",
@@ -76,13 +75,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T15:58:23.408500Z",
-      "score": 14.0,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 7.2
-    },
     {
       "ts": "2026-08-22T16:25:08.470959Z",
       "score": 14.8,
@@ -4775,6 +4767,13 @@
     },
     {
       "ts": "2026-12-10T20:13:20.785135Z",
+      "score": 18.8,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 14.1
+    },
+    {
+      "ts": "2026-12-11T10:15:09.461361Z",
       "score": 18.8,
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
