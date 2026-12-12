@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-12T03:25:21.095772Z",
-  "score": 24.7,
+  "generated_at": "2026-12-12T18:42:35.867791Z",
+  "score": 22.3,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "weather balloon energy",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -7.7,
-    "d24h": 4.5,
+    "d1h": 5.2,
+    "d24h": 3.7,
     "peak90": 64.4
   },
   "contributing_factors": {
     "news_velocity": 0.0,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
-    "solar_flares": 5.0,
+    "solar_flares": 2.5,
     "asteroid_approach": 7.3,
     "search_interest": 0.0,
-    "space_weather_alerts": 3.6,
-    "seismic": 2.6,
-    "alien_variance": 3.2
+    "space_weather_alerts": 4.8,
+    "seismic": 0.0,
+    "alien_variance": 3.9
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,53 +31,47 @@
     "day": 181,
     "date": "12.12.2026",
     "declassified": "12.12.26",
-    "generated_utc": "03:25",
+    "generated_utc": "18:42",
     "top_drivers": [
-      "NOAA space-weather alerts active: 3",
+      "NOAA space-weather alerts active: 4",
       "NEO (2010 VQ) passing Earth at 4.6 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 21.7,
-    "baseline_recent": 15.0,
+    "live_signal": 18.5,
+    "baseline_recent": 15.1,
     "score_gain": 1.3,
     "kp": null,
-    "xray_class": "C",
+    "xray_class": "B",
     "closest_asteroid_ld": 4.5572098436,
     "asteroid_name": "(2010 VQ)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -3.5134294952528955,
-    "earthquakes_24h": 1,
-    "max_quake_mag_24h": 5.2,
-    "swpc_alerts_24h": 3
+    "wiki_spike_pct": -4.18042697993186,
+    "earthquakes_24h": 0,
+    "max_quake_mag_24h": 0,
+    "swpc_alerts_24h": 4
   },
   "ticker": [
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTK04\r Serial Number: 2700\r Issue Time: 2026 Dec 12 0523 UTC\r \r ALERT: Geomagnetic K-index of 4  Threshold Reac",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5463\r Issue Time: 2026 Dec 12 0522 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTTP4\r Serial Number: 721\r Issue Time: 2026 Dec 12 0225 UTC\r \r ALERT: Type IV Radio Emission  Begin Time: 2026 ",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1536\r Issue Time: 2026 Dec 12 0047 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2026",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3789\r Issue Time: 2026 Dec 11 0948 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "seismic",
-      "text": "Significant seismic event: 8 km NNW of Minto, Alaska",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/map/"
     },
     {
       "type": "neo",
@@ -87,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T16:49:09.168042Z",
-      "score": 13.5,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 6.6
-    },
     {
       "ts": "2026-08-22T17:15:27.559445Z",
       "score": 16.0,
@@ -4790,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 21.7
+    },
+    {
+      "ts": "2026-12-12T18:42:35.807708Z",
+      "score": 22.3,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 18.5
     }
   ],
   "sources": [
