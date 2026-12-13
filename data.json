@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T18:42:35.867791Z",
-  "score": 22.3,
+  "generated_at": "2026-12-13T07:45:01.968039Z",
+  "score": 13.0,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
-    "index": 1,
-    "color": "#5DD49C",
+    "name": "NOTHINGBURGER",
+    "flavor": "all quiet",
+    "index": 0,
+    "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
-    "min": 15
+    "min": 0
   },
   "deltas": {
-    "d1h": 5.2,
-    "d24h": 3.7,
+    "d1h": -5.8,
+    "d24h": -8.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -19,75 +19,49 @@
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
-    "asteroid_approach": 7.3,
+    "asteroid_approach": 3.2,
     "search_interest": 0.0,
-    "space_weather_alerts": 4.8,
+    "space_weather_alerts": 0.0,
     "seismic": 0.0,
-    "alien_variance": 3.9
+    "alien_variance": 0.8
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 181,
-    "day": 181,
-    "date": "12.12.2026",
-    "declassified": "12.12.26",
-    "generated_utc": "18:42",
+    "number": 182,
+    "day": 182,
+    "date": "13.12.2026",
+    "declassified": "13.12.26",
+    "generated_utc": "07:45",
     "top_drivers": [
-      "NOAA space-weather alerts active: 4",
-      "NEO (2010 VQ) passing Earth at 4.6 lunar distances"
+      "NEO (2019 UJ15) passing Earth at 29.8 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 18.5,
-    "baseline_recent": 15.1,
+    "live_signal": 6.5,
+    "baseline_recent": 15.2,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
-    "closest_asteroid_ld": 4.5572098436,
-    "asteroid_name": "(2010 VQ)",
-    "gdelt_spike_pct": null,
+    "closest_asteroid_ld": 29.812420457,
+    "asteroid_name": "(2019 UJ15)",
+    "gdelt_spike_pct": -54.49374288964732,
     "x_last_hour": 0,
-    "wiki_spike_pct": -4.18042697993186,
+    "wiki_spike_pct": -14.325109756739806,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 4
+    "swpc_alerts_24h": 0
   },
   "ticker": [
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTK04\r Serial Number: 2700\r Issue Time: 2026 Dec 12 0523 UTC\r \r ALERT: Geomagnetic K-index of 4  Threshold Reac",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5463\r Issue Time: 2026 Dec 12 0522 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTTP4\r Serial Number: 721\r Issue Time: 2026 Dec 12 0225 UTC\r \r ALERT: Type IV Radio Emission  Begin Time: 2026 ",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
       "type": "neo",
-      "text": "NEO (2010 VQ) passing at 4.56 LD (~17m, 4.3 km/s)",
+      "text": "NEO (2019 UJ15) passing at 29.81 LD (~748m, 16.5 km/s)",
       "source": "NASA NeoWs",
       "url": "https://cneos.jpl.nasa.gov/ca/"
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T17:15:27.559445Z",
-      "score": 16.0,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.9
-    },
     {
       "ts": "2026-08-22T17:38:18.397211Z",
       "score": 14.9,
@@ -4784,6 +4758,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 18.5
+    },
+    {
+      "ts": "2026-12-13T07:45:01.876979Z",
+      "score": 13.0,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 6.5
     }
   ],
   "sources": [
