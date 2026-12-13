@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-13T07:45:01.968039Z",
-  "score": 13.0,
+  "generated_at": "2026-12-13T23:11:28.066132Z",
+  "score": 20.1,
   "band": {
-    "name": "NOTHINGBURGER",
-    "flavor": "all quiet",
-    "index": 0,
-    "color": "#00FF94",
+    "name": "PROBABLY SWAMP GAS",
+    "flavor": "probably venus",
+    "index": 1,
+    "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
-    "min": 0
+    "min": 15
   },
   "deltas": {
-    "d1h": -5.8,
-    "d24h": -8.2,
+    "d1h": 1.3,
+    "d24h": -6.8,
     "peak90": 64.4
   },
   "contributing_factors": {
     "news_velocity": 0.0,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
-    "solar_flares": 2.5,
+    "solar_flares": 5.0,
     "asteroid_approach": 3.2,
     "search_interest": 0.0,
-    "space_weather_alerts": 0.0,
-    "seismic": 0.0,
-    "alien_variance": 0.8
+    "space_weather_alerts": 1.2,
+    "seismic": 2.7,
+    "alien_variance": 3.5
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,29 +31,49 @@
     "day": 182,
     "date": "13.12.2026",
     "declassified": "13.12.26",
-    "generated_utc": "07:45",
+    "generated_utc": "23:11",
     "top_drivers": [
+      "Confira lista com 81 concursos abertos e 34 . 848 vagas em todo o pa\u00eds",
+      "NOAA space-weather alerts active: 1",
       "NEO (2019 UJ15) passing Earth at 29.8 lunar distances"
     ],
-    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
+    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 6.5,
+    "live_signal": 15.6,
     "baseline_recent": 15.2,
     "score_gain": 1.3,
     "kp": null,
-    "xray_class": "B",
+    "xray_class": "C",
     "closest_asteroid_ld": 29.812420457,
     "asteroid_name": "(2019 UJ15)",
-    "gdelt_spike_pct": -54.49374288964732,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
     "wiki_spike_pct": -14.325109756739806,
-    "earthquakes_24h": 0,
-    "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 0
+    "earthquakes_24h": 1,
+    "max_quake_mag_24h": 5.4,
+    "swpc_alerts_24h": 1
   },
   "ticker": [
+    {
+      "type": "news",
+      "text": "Confira lista com 81 concursos abertos e 34 . 848 vagas em todo o pa\u00eds",
+      "source": "correiobraziliense.com.br",
+      "url": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7553274-confira-lista-com-81-concursos-abertos-e-34-848-vagas-em-todo-o-pais.html"
+    },
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3790\r Issue Time: 2026 Dec 13 1733 UTC\r \r ALERT: Electron 2MeV Integral Flux exceeded 1,0",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "seismic",
+      "text": "Significant seismic event: 79 km ENE of Dingxi, China",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/map/"
+    },
     {
       "type": "neo",
       "text": "NEO (2019 UJ15) passing at 29.81 LD (~748m, 16.5 km/s)",
@@ -62,13 +82,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T17:38:18.397211Z",
-      "score": 14.9,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 8.4
-    },
     {
       "ts": "2026-08-22T17:57:07.533252Z",
       "score": 16.1,
@@ -4765,6 +4778,13 @@
       "band": "NOTHINGBURGER",
       "i": 0,
       "live": 6.5
+    },
+    {
+      "ts": "2026-12-13T23:11:28.001697Z",
+      "score": 20.1,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 15.6
     }
   ],
   "sources": [
