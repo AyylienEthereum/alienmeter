@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T10:43:30.751325Z",
-  "score": 17.2,
+  "generated_at": "2026-12-15T07:58:40.173440Z",
+  "score": 16.3,
   "band": {
     "name": "PROBABLY SWAMP GAS",
     "flavor": "probably venus",
@@ -10,8 +10,8 @@
     "min": 15
   },
   "deltas": {
-    "d1h": -7.5,
-    "d24h": -8.5,
+    "d1h": -6.0,
+    "d24h": -7.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -19,69 +19,87 @@
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
-    "asteroid_approach": 3.2,
+    "asteroid_approach": 3.4,
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
-    "seismic": 2.7,
-    "alien_variance": 2.3
+    "seismic": 0.0,
+    "alien_variance": 3.6
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 183,
-    "day": 183,
-    "date": "14.12.2026",
-    "declassified": "14.12.26",
-    "generated_utc": "10:43",
+    "number": 184,
+    "day": 184,
+    "date": "15.12.2026",
+    "declassified": "15.12.26",
+    "generated_utc": "07:58",
     "top_drivers": [
+      "New Mexico Supreme Court forms commission over public defender shortage",
       "NOAA space-weather alerts active: 1",
-      "NEO (2019 UJ15) passing Earth at 29.8 lunar distances"
+      "NEO (2005 YU128) passing Earth at 28.7 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 11.9,
-    "baseline_recent": 15.2,
+    "live_signal": 10.7,
+    "baseline_recent": 15.3,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
-    "closest_asteroid_ld": 29.812420457,
-    "asteroid_name": "(2019 UJ15)",
+    "closest_asteroid_ld": 28.69234436,
+    "asteroid_name": "(2005 YU128)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -9.89429824982479,
-    "earthquakes_24h": 1,
-    "max_quake_mag_24h": 5.4,
+    "wiki_spike_pct": -8.564937377860353,
+    "earthquakes_24h": 0,
+    "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
   },
   "ticker": [
     {
+      "type": "news",
+      "text": "New Mexico Supreme Court forms commission over public defender shortage",
+      "source": "abqjournal.com",
+      "url": "https://www.abqjournal.com/news/as-public-defender-shortage-worsens-new-mexico-supreme-court-forms-commission-to-study-issue/3180559"
+    },
+    {
+      "type": "news",
+      "text": "\u0421\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u043a \u043f\u043e\u043b\u0438\u0446\u0438\u0438 \u0440\u0430\u0441\u0441\u043a\u0430\u0437\u0430\u043b \u043e\u0431 \u043e\u0441\u0442\u0430\u043d\u043a\u0430\u0445 \u043f\u0440\u0438\u0448\u0435\u043b\u044c\u0446\u0430 \u043d\u0430 \u0430\u0432\u0438\u0430\u0431\u0430\u0437\u0435 \u0432 \u0421\u0428\u0410",
+      "source": "lenta.ru",
+      "url": "https://lenta.ru/news/2026/12/15/politseyskiy-rasskazal-ob-ostankah-prisheltsa-na-aviabaze-v-ssha/"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=fa2q3rrs6n9c916q6ptbfeb151"
+    },
+    {
+      "type": "news",
+      "text": "Carlsbad Council Accepts Vacant Lot for Infill Housing Initiative",
+      "source": "currentargus.com",
+      "url": "https://currentargus.com/carlsbad-council-accepts-vacant-lot-for-infill-housing-initiative/"
+    },
+    {
+      "type": "news",
+      "text": "Confira lista com 81 concursos abertos e 34 . 848 vagas em todo o pa\u00eds",
+      "source": "correiobraziliense.com.br",
+      "url": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7553274-confira-lista-com-81-concursos-abertos-e-34-848-vagas-em-todo-o-pais.html"
+    },
+    {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3790\r Issue Time: 2026 Dec 13 1733 UTC\r \r ALERT: Electron 2MeV Integral Flux exceeded 1,0",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5464\r Issue Time: 2026 Dec 15 0516 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
-      "type": "seismic",
-      "text": "Significant seismic event: 73 km ENE of Dingxi, China",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/map/"
-    },
-    {
       "type": "neo",
-      "text": "NEO (2019 UJ15) passing at 29.81 LD (~748m, 16.5 km/s)",
+      "text": "NEO (2005 YU128) passing at 28.69 LD (~53m, 9.5 km/s)",
       "source": "NASA NeoWs",
       "url": "https://cneos.jpl.nasa.gov/ca/"
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-22T18:26:53.563314Z",
-      "score": 16.4,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 10.4
-    },
     {
       "ts": "2026-08-22T18:58:18.383914Z",
       "score": 16.0,
@@ -4778,6 +4796,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 11.9
+    },
+    {
+      "ts": "2026-12-15T07:58:40.087388Z",
+      "score": 16.3,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 10.7
     }
   ],
   "sources": [
