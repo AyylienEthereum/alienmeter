@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T02:40:08.370283Z",
-  "score": 19.5,
+  "generated_at": "2026-12-19T08:36:16.231321Z",
+  "score": 20.6,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 3.1,
-    "d24h": 4.6,
+    "d1h": 0.5,
+    "d24h": 6.6,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 2.4,
     "seismic": 3.5,
-    "alien_variance": 1.4
+    "alien_variance": 2.8
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,7 +31,7 @@
     "day": 188,
     "date": "19.12.2026",
     "declassified": "19.12.26",
-    "generated_utc": "02:40",
+    "generated_utc": "08:36",
     "top_drivers": [
       "NOAA space-weather alerts active: 2",
       "NEO (2018 FQ4) passing Earth at 16.7 lunar distances"
@@ -40,16 +40,16 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 15.1,
+    "live_signal": 16.5,
     "baseline_recent": 14.8,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 16.6730241105,
     "asteroid_name": "(2018 FQ4)",
-    "gdelt_spike_pct": -17.021276595744684,
+    "gdelt_spike_pct": -23.04632662611138,
     "x_last_hour": 0,
-    "wiki_spike_pct": -17.45598998997982,
+    "wiki_spike_pct": -25.949188670567118,
     "earthquakes_24h": 1,
     "max_quake_mag_24h": 7.1,
     "swpc_alerts_24h": 2
@@ -81,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T01:02:10.208716Z",
-      "score": 43.9,
-      "band": "THAT'S WEIRD",
-      "i": 2,
-      "live": 45.7
-    },
     {
       "ts": "2026-08-23T02:37:25.613705Z",
       "score": 14.3,
@@ -4784,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 15.1
+    },
+    {
+      "ts": "2026-12-19T08:36:16.146366Z",
+      "score": 20.6,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 16.5
     }
   ],
   "sources": [
