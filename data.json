@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T00:21:41.228478Z",
-  "score": 15.3,
+  "generated_at": "2026-12-20T05:27:54.713472Z",
+  "score": 16.3,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "probably venus",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -5.3,
-    "d24h": -1.8,
+    "d1h": -1.2,
+    "d24h": -10.5,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 0.0,
     "seismic": 2.9,
-    "alien_variance": 2.5
+    "alien_variance": 3.7
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,7 +31,7 @@
     "day": 189,
     "date": "20.12.2026",
     "declassified": "20.12.26",
-    "generated_utc": "00:21",
+    "generated_utc": "05:27",
     "top_drivers": [
       "NEO (2020 AZ1) passing Earth at 22.3 lunar distances"
     ],
@@ -39,16 +39,16 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 9.8,
+    "live_signal": 11.0,
     "baseline_recent": 14.8,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "A",
     "closest_asteroid_ld": 22.2993464609,
     "asteroid_name": "(2020 AZ1)",
-    "gdelt_spike_pct": -23.04632662611138,
+    "gdelt_spike_pct": -29.21401515151515,
     "x_last_hour": 0,
-    "wiki_spike_pct": -25.895339371380878,
+    "wiki_spike_pct": -24.5312219182459,
     "earthquakes_24h": 1,
     "max_quake_mag_24h": 5.8,
     "swpc_alerts_24h": 0
@@ -68,13 +68,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T05:35:11.464569Z",
-      "score": 13.7,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 7.0
-    },
     {
       "ts": "2026-08-23T06:02:13.431112Z",
       "score": 13.9,
@@ -4771,6 +4764,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 9.8
+    },
+    {
+      "ts": "2026-12-20T05:27:54.628234Z",
+      "score": 16.3,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 11.0
     }
   ],
   "sources": [
