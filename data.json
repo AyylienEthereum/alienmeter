@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T07:58:22.355861Z",
-  "score": 16.9,
+  "generated_at": "2026-12-22T15:36:04.790283Z",
+  "score": 17.0,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
+    "flavor": "probably venus",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": -3.9,
-    "d24h": -17.7,
+    "d1h": -2.3,
+    "d24h": -2.4,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 3.8
+    "alien_variance": 3.9
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,8 +31,9 @@
     "day": 191,
     "date": "22.12.2026",
     "declassified": "22.12.26",
-    "generated_utc": "07:58",
+    "generated_utc": "15:36",
     "top_drivers": [
+      "Trump Says  Super Intelligence , Globalists Scream Apocalypse ... And Ordinary People Shrug",
       "NOAA space-weather alerts active: 1",
       "NEO (2020 AZ1) passing Earth at 22.3 lunar distances"
     ],
@@ -40,14 +41,14 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 11.9,
+    "live_signal": 12.0,
     "baseline_recent": 14.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 22.2993464609,
     "asteroid_name": "(2020 AZ1)",
-    "gdelt_spike_pct": -84.79164554395214,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
     "wiki_spike_pct": -13.566961747746284,
     "earthquakes_24h": 0,
@@ -55,6 +56,36 @@
     "swpc_alerts_24h": 1
   },
   "ticker": [
+    {
+      "type": "news",
+      "text": "Trump Says  Super Intelligence , Globalists Scream Apocalypse ... And Ordinary People Shrug",
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/ai/trump-says-super-intelligence-globalists-scream-apocalypse-and-ordinary-people-shrug"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=172pb1svg44813ltpjcb0b2dd0"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=o0mi2j77d83eefr854pns8jk45"
+    },
+    {
+      "type": "news",
+      "text": "The weakening economic case for new gas - fired power in Indonesia | Hellenic Shipping News Worldwide",
+      "source": "hellenicshippingnews.com",
+      "url": "https://www.hellenicshippingnews.com/the-weakening-economic-case-for-new-gas-fired-power-in-indonesia/"
+    },
+    {
+      "type": "news",
+      "text": "OVNI no Cear\u00e1 ? Objeto luminoso \u00e9 visto no c\u00e9u e intriga populao",
+      "source": "g1.globo.com",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/ovni-no-ceara-objeto-e-visto-no-ceu-de-cidades-cearenses-e-intriga-populacao-entenda.ghtml"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: WATA20\r Serial Number: 1146\r Issue Time: 2026 Dec 22 0538 UTC\r \r WATCH: Geomagnetic Storm Category G1 Predicted ",
@@ -69,13 +100,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T10:49:45.300601Z",
-      "score": 12.1,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 5.0
-    },
     {
       "ts": "2026-08-23T11:15:43.811757Z",
       "score": 11.9,
@@ -4772,6 +4796,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 11.9
+    },
+    {
+      "ts": "2026-12-22T15:36:04.723462Z",
+      "score": 17.0,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 12.0
     }
   ],
   "sources": [
