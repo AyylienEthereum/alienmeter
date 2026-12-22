@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T19:20:52.657693Z",
-  "score": 19.6,
+  "generated_at": "2026-12-22T01:42:34.082004Z",
+  "score": 13.6,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
-    "index": 1,
-    "color": "#5DD49C",
+    "name": "NOTHINGBURGER",
+    "flavor": "all quiet",
+    "index": 0,
+    "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
-    "min": 15
+    "min": 0
   },
   "deltas": {
-    "d1h": -5.8,
-    "d24h": -3.7,
+    "d1h": 1.9,
+    "d24h": -7.6,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,27 +21,27 @@
     "solar_flares": 2.5,
     "asteroid_approach": 4.4,
     "search_interest": 0.0,
-    "space_weather_alerts": 6.0,
+    "space_weather_alerts": 0.0,
     "seismic": 0.0,
-    "alien_variance": 2.4
+    "alien_variance": 0.7
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 190,
-    "day": 190,
-    "date": "21.12.2026",
-    "declassified": "21.12.26",
-    "generated_utc": "19:20",
+    "number": 191,
+    "day": 191,
+    "date": "22.12.2026",
+    "declassified": "22.12.26",
+    "generated_utc": "01:42",
     "top_drivers": [
-      "NOAA space-weather alerts active: 5",
+      "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
       "NEO (2020 AZ1) passing Earth at 22.3 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 15.3,
-    "baseline_recent": 14.7,
+    "live_signal": 7.6,
+    "baseline_recent": 14.8,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -49,29 +49,29 @@
     "asteroid_name": "(2020 AZ1)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -21.286589791145875,
+    "wiki_spike_pct": -21.28653507262698,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 5
+    "swpc_alerts_24h": 0
   },
   "ticker": [
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5468\r Issue Time: 2026 Dec 20 2357 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=o0mi2j77d83eefr854pns8jk45"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5467\r Issue Time: 2026 Dec 20 2356 UTC\r \r CANCEL WARNING: Geomagnetic K-index of 4 expect",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+      "type": "news",
+      "text": "The weakening economic case for new gas - fired power in Indonesia | Hellenic Shipping News Worldwide",
+      "source": "hellenicshippingnews.com",
+      "url": "https://www.hellenicshippingnews.com/the-weakening-economic-case-for-new-gas-fired-power-in-indonesia/"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5466\r Issue Time: 2026 Dec 20 2351 UTC\r \r WARNING: Geomagnetic K-index of 4 expected  Val",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+      "type": "news",
+      "text": "OVNI no Cear\u00e1 ? Objeto luminoso \u00e9 visto no c\u00e9u e intriga populao",
+      "source": "g1.globo.com",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/ovni-no-ceara-objeto-e-visto-no-ceu-de-cidades-cearenses-e-intriga-populacao-entenda.ghtml"
     },
     {
       "type": "neo",
@@ -81,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T09:59:36.559738Z",
-      "score": 12.2,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 5.1
-    },
     {
       "ts": "2026-08-23T10:27:22.856522Z",
       "score": 13.6,
@@ -4784,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 15.3
+    },
+    {
+      "ts": "2026-12-22T01:42:34.002491Z",
+      "score": 13.6,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 7.6
     }
   ],
   "sources": [
