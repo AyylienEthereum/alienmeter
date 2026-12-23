@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T21:02:48.328105Z",
-  "score": 15.4,
+  "generated_at": "2026-12-23T01:21:34.388740Z",
+  "score": 14.7,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "nothing to see here",
-    "index": 1,
-    "color": "#5DD49C",
+    "name": "NOTHINGBURGER",
+    "flavor": "all quiet",
+    "index": 0,
+    "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
-    "min": 15
+    "min": 0
   },
   "deltas": {
-    "d1h": -4.2,
-    "d24h": -26.1,
+    "d1h": 1.1,
+    "d24h": -27.1,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -19,37 +19,37 @@
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
     "solar_flares": 2.5,
-    "asteroid_approach": 4.4,
+    "asteroid_approach": 4.3,
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 1.9
+    "alien_variance": 1.1
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 191,
-    "day": 191,
-    "date": "22.12.2026",
-    "declassified": "22.12.26",
-    "generated_utc": "21:02",
+    "number": 192,
+    "day": 192,
+    "date": "23.12.2026",
+    "declassified": "23.12.26",
+    "generated_utc": "01:21",
     "top_drivers": [
       "NOAA space-weather alerts active: 1",
-      "NEO (2020 AZ1) passing Earth at 22.3 lunar distances"
+      "NEO (2019 YZ3) passing Earth at 22.8 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 10.0,
-    "baseline_recent": 14.7,
+    "live_signal": 9.1,
+    "baseline_recent": 14.5,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
-    "closest_asteroid_ld": 22.2993464609,
-    "asteroid_name": "(2020 AZ1)",
+    "closest_asteroid_ld": 22.8487852319,
+    "asteroid_name": "(2019 YZ3)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -13.566961747746284,
+    "wiki_spike_pct": -13.744930148715634,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
@@ -63,19 +63,12 @@
     },
     {
       "type": "neo",
-      "text": "NEO (2020 AZ1) passing at 22.30 LD (~28m, 4.0 km/s)",
+      "text": "NEO (2019 YZ3) passing at 22.85 LD (~334m, 22.0 km/s) \u2014 PHA",
       "source": "NASA NeoWs",
       "url": "https://cneos.jpl.nasa.gov/ca/"
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T11:38:04.725274Z",
-      "score": 12.1,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 5.0
-    },
     {
       "ts": "2026-08-23T11:57:02.974352Z",
       "score": 11.2,
@@ -4772,6 +4765,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 10.0
+    },
+    {
+      "ts": "2026-12-23T01:21:34.303567Z",
+      "score": 14.7,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 9.1
     }
   ],
   "sources": [
