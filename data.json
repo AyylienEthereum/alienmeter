@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T00:49:21.995738Z",
-  "score": 17.9,
+  "generated_at": "2026-12-24T06:57:57.572266Z",
+  "score": 18.3,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "probably venus",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 3.2,
-    "d24h": 2.5,
+    "d1h": 3.7,
+    "d24h": 1.9,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 0.8
+    "alien_variance": 1.3
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,70 +31,45 @@
     "day": 193,
     "date": "24.12.2026",
     "declassified": "24.12.26",
-    "generated_utc": "00:49",
+    "generated_utc": "06:57",
     "top_drivers": [
-      "Dave Mustaine suosittelee musiikkia aloitteleville kitaristeille",
-      "NOAA space-weather alerts active: 5",
+      "NOAA space-weather alerts active: 15",
       "NEO (2019 YZ3) passing Earth at 22.8 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 13.6,
-    "baseline_recent": 13.9,
+    "live_signal": 14.1,
+    "baseline_recent": 14.0,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 22.8487852319,
     "asteroid_name": "(2019 YZ3)",
-    "gdelt_spike_pct": null,
+    "gdelt_spike_pct": -83.70387614945874,
     "x_last_hour": 0,
-    "wiki_spike_pct": -11.327140642957305,
+    "wiki_spike_pct": -15.02716307050121,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 5
+    "swpc_alerts_24h": 15
   },
   "ticker": [
     {
-      "type": "news",
-      "text": "Dave Mustaine suosittelee musiikkia aloitteleville kitaristeille",
-      "source": "kaaoszine.fi",
-      "url": "https://kaaoszine.fi/megadethin-dave-mustaine-suosittelee-aloitteleville-kitaristeille-kissin-ufon/"
-    },
-    {
-      "type": "news",
-      "text": "Improving our historical record",
-      "source": "nature.com",
-      "url": "https://www.nature.com/articles/d41586-026-04093-w"
-    },
-    {
-      "type": "news",
-      "text": "Trump Says  Super Intelligence , Globalists Scream Apocalypse ... And Ordinary People Shrug",
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/ai/trump-says-super-intelligence-globalists-scream-apocalypse-and-ordinary-people-shrug"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=172pb1svg44813ltpjcb0b2dd0"
-    },
-    {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTK05\r Serial Number: 2065\r Issue Time: 2026 Dec 23 1837 UTC\r \r ALERT: Geomagnetic K-index of 5  Threshold Reac",
+      "text": "Space Weather Message Code: ALTK06\r Serial Number: 730\r Issue Time: 2026 Dec 24 0601 UTC\r \r ALERT: Geomagnetic K-index of 6  Threshold Reach",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5470\r Issue Time: 2026 Dec 23 1813 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
+      "text": "Space Weather Message Code: WARK05\r Serial Number: 2280\r Issue Time: 2026 Dec 24 0528 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 5 expe",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: WARK05\r Serial Number: 2278\r Issue Time: 2026 Dec 23 1714 UTC\r \r WARNING: Geomagnetic K-index of 5 expected  Val",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5472\r Issue Time: 2026 Dec 24 0527 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -106,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T14:17:34.694961Z",
-      "score": 12.1,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 5.1
-    },
     {
       "ts": "2026-08-23T14:47:31.056621Z",
       "score": 12.7,
@@ -4809,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 13.6
+    },
+    {
+      "ts": "2026-12-24T06:57:57.497540Z",
+      "score": 18.3,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 14.1
     }
   ],
   "sources": [
