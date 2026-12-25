@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:15:56.686409Z",
-  "score": 19.8,
+  "generated_at": "2026-12-25T00:18:48.999948Z",
+  "score": 17.7,
   "band": {
     "name": "PROBABLY SWAMP GAS",
     "flavor": "nothing to see here",
@@ -10,8 +10,8 @@
     "min": 15
   },
   "deltas": {
-    "d1h": 0.7,
-    "d24h": 4.5,
+    "d1h": -0.2,
+    "d24h": 1.0,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,24 +23,24 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 3.3
+    "alien_variance": 0.6
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 193,
-    "day": 193,
-    "date": "24.12.2026",
-    "declassified": "24.12.26",
-    "generated_utc": "20:15",
+    "number": 194,
+    "day": 194,
+    "date": "25.12.2026",
+    "declassified": "25.12.26",
+    "generated_utc": "00:18",
     "top_drivers": [
-      "NOAA space-weather alerts active: 19",
+      "NOAA space-weather alerts active: 20",
       "NEO (2019 YZ3) passing Earth at 22.8 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 16.1,
+    "live_signal": 13.4,
     "baseline_recent": 13.9,
     "score_gain": 1.3,
     "kp": null,
@@ -49,12 +49,18 @@
     "asteroid_name": "(2019 YZ3)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -15.02716307050121,
+    "wiki_spike_pct": -14.450494416503282,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 19
+    "swpc_alerts_24h": 20
   },
   "ticker": [
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTK06\r Serial Number: 731\r Issue Time: 2026 Dec 24 2046 UTC\r \r ALERT: Geomagnetic K-index of 6  Threshold Reach",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTK05\r Serial Number: 2070\r Issue Time: 2026 Dec 24 1841 UTC\r \r ALERT: Geomagnetic K-index of 5  Threshold Reac",
@@ -68,12 +74,6 @@
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK06\r Serial Number: 675\r Issue Time: 2026 Dec 24 1747 UTC\r \r WARNING: Geomagnetic K-index of 6 expected  Vali",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
       "type": "neo",
       "text": "NEO (2019 YZ3) passing at 22.85 LD (~334m, 22.0 km/s) \u2014 PHA",
       "source": "NASA NeoWs",
@@ -81,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T15:45:40.035418Z",
-      "score": 12.7,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 5.9
-    },
     {
       "ts": "2026-08-23T16:00:06.146159Z",
       "score": 13.1,
@@ -4784,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 16.1
+    },
+    {
+      "ts": "2026-12-25T00:18:48.924531Z",
+      "score": 17.7,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 13.4
     }
   ],
   "sources": [
