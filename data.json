@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T16:46:37.250998Z",
-  "score": 12.3,
+  "generated_at": "2026-12-26T20:37:24.508240Z",
+  "score": 12.6,
   "band": {
     "name": "NOTHINGBURGER",
     "flavor": "all quiet",
@@ -10,8 +10,8 @@
     "min": 0
   },
   "deltas": {
-    "d1h": -2.8,
-    "d24h": -3.9,
+    "d1h": -2.5,
+    "d24h": -3.1,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 2.1
+    "alien_variance": 2.5
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,8 +31,9 @@
     "day": 195,
     "date": "26.12.2026",
     "declassified": "26.12.26",
-    "generated_utc": "16:46",
+    "generated_utc": "20:37",
     "top_drivers": [
+      "Inside Dido life now amid  comeback  rumours as she celebrates 55th birthday",
       "NOAA space-weather alerts active: 1",
       "NEO (2020 AF2) passing Earth at 44.8 lunar distances"
     ],
@@ -40,8 +41,8 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 6.6,
-    "baseline_recent": 13.7,
+    "live_signal": 7.0,
+    "baseline_recent": 13.6,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -56,6 +57,18 @@
   },
   "ticker": [
     {
+      "type": "news",
+      "text": "Inside Dido life now amid  comeback  rumours as she celebrates 55th birthday",
+      "source": "dailystar.co.uk",
+      "url": "https://www.dailystar.co.uk/showbiz/inside-didos-life-now-amid-37988255"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=vc0eol34iiihjf9542cpf68ed1"
+    },
+    {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3793\r Issue Time: 2026 Dec 26 0501 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
@@ -69,13 +82,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T18:56:03.630929Z",
-      "score": 13.0,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 6.3
-    },
     {
       "ts": "2026-08-23T19:19:07.641846Z",
       "score": 13.2,
@@ -4772,6 +4778,13 @@
       "band": "NOTHINGBURGER",
       "i": 0,
       "live": 6.6
+    },
+    {
+      "ts": "2026-12-26T20:37:24.438379Z",
+      "score": 12.6,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 7.0
     }
   ],
   "sources": [
