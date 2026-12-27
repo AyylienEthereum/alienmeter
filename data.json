@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T18:02:02.305333Z",
-  "score": 12.8,
+  "generated_at": "2026-12-27T22:12:43.191911Z",
+  "score": 12.9,
   "band": {
     "name": "NOTHINGBURGER",
-    "flavor": "boringly terrestrial",
+    "flavor": "the aliens are sleeping",
     "index": 0,
     "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
     "min": 0
   },
   "deltas": {
-    "d1h": 0.2,
-    "d24h": -5.3,
+    "d1h": 1.0,
+    "d24h": -2.9,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 2.9
+    "alien_variance": 3.0
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,8 +31,9 @@
     "day": 196,
     "date": "27.12.2026",
     "declassified": "27.12.26",
-    "generated_utc": "18:02",
+    "generated_utc": "22:12",
     "top_drivers": [
+      "Overheard in a French Bar ( Redux ) ",
       "NOAA space-weather alerts active: 1",
       "NEO (2020 AF2) passing Earth at 44.8 lunar distances"
     ],
@@ -40,7 +41,7 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 7.4,
+    "live_signal": 7.5,
     "baseline_recent": 13.5,
     "score_gain": 1.3,
     "kp": null,
@@ -56,6 +57,66 @@
   },
   "ticker": [
     {
+      "type": "news",
+      "text": "Overheard in a French Bar ( Redux ) ",
+      "source": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/27/800147302/community/overheard-in-a-french-bar-redux/"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Astronaut UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Astronaut%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Scott Carpenter UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Scott%20Carpenter%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : White UFO Caught In NASA Photo , Where Astronaut States He Saw White Objects Near His Module ! UAP Sighting News . ",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/2026/12/white-ufo-caught-in-nasa-photo-where.html"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : White UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/White%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : White flakes UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/White%20flakes%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-24T19:36:00-07:00&max-results=10"
+    },
+    {
+      "type": "news",
+      "text": "UK told UFOs are  real  as bombshell documents resurface",
+      "source": "express.co.uk",
+      "url": "https://www.express.co.uk/news/weird/2277339/uk-told-ufos-are-real"
+    },
+    {
+      "type": "news",
+      "text": "Albuquerque songwriter finds inspiration in New Mexico fishing report",
+      "source": "abqjournal.com",
+      "url": "https://www.abqjournal.com/lifestyles/local-songwriter-takes-inspiration-from-the-weekly-fishing-report/3166047"
+    },
+    {
+      "type": "news",
+      "text": "Column : What kind of year has it been for architecture ? ",
+      "source": "chicagotribune.com",
+      "url": "https://www.chicagotribune.com/2026/12/27/column-2026-year-in-chicago-architecture/"
+    },
+    {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3794\r Issue Time: 2026 Dec 27 0723 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
@@ -69,13 +130,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T20:46:57.128677Z",
-      "score": 19.3,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 14.4
-    },
     {
       "ts": "2026-08-23T21:15:42.921485Z",
       "score": 16.3,
@@ -4772,6 +4826,13 @@
       "band": "NOTHINGBURGER",
       "i": 0,
       "live": 7.4
+    },
+    {
+      "ts": "2026-12-27T22:12:43.133002Z",
+      "score": 12.9,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 7.5
     }
   ],
   "sources": [
