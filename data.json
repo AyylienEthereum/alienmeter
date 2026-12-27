@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T05:39:05.562246Z",
-  "score": 12.2,
+  "generated_at": "2026-12-27T12:06:23.864452Z",
+  "score": 12.0,
   "band": {
     "name": "NOTHINGBURGER",
-    "flavor": "boringly terrestrial",
+    "flavor": "all quiet",
     "index": 0,
     "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
     "min": 0
   },
   "deltas": {
-    "d1h": -1.6,
-    "d24h": -6.4,
+    "d1h": -0.3,
+    "d24h": -6.6,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,9 +21,9 @@
     "solar_flares": 2.5,
     "asteroid_approach": 0.8,
     "search_interest": 0.0,
-    "space_weather_alerts": 0.0,
+    "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 3.3
+    "alien_variance": 1.9
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,17 @@
     "day": 196,
     "date": "27.12.2026",
     "declassified": "27.12.26",
-    "generated_utc": "05:39",
+    "generated_utc": "12:06",
     "top_drivers": [
-      "UFO Sightings Daily",
+      "NOAA space-weather alerts active: 1",
       "NEO (2020 AF2) passing Earth at 44.8 lunar distances"
     ],
     "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 6.6,
-    "baseline_recent": 13.6,
+    "live_signal": 6.4,
+    "baseline_recent": 13.5,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -52,68 +52,14 @@
     "wiki_spike_pct": -12.534337964053059,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 0
+    "swpc_alerts_24h": 1
   },
   "ticker": [
     {
-      "type": "news",
-      "text": "UFO Sightings Daily",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-24T19:12:00-07:00&max-results=10"
-    },
-    {
-      "type": "news",
-      "text": "\u5165\u95e8\u6cb9\u70df\u673a\u907f\u5751\u6307\u5357 \uff1a \u76d8\u70b9\u9884\u7b972000\u5143\u4ef7\u4f4d\u54ea\u6b3e\u66f4\u9002\u5408\u65e5\u5e38\u7092\u83dc - \u70ed\u70b9\u8d44\u8baf - ITBear\u79d1\u6280\u8d44\u8baf",
-      "source": "itbear.com.cn",
-      "url": "https://www.itbear.com.cn/html/2026-12/1645164.html"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Michigan UFO",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search/label/Michigan%20UFO"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Acorn - Shaped UFO Moves Slowly And Steadily Over Medell\u00edn , Colombia , Dec 8 , 2026 , UAP Sighting News . VIDEO !!! ",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/2026/12/acorn-shaped-ufo-moves-slowly-and.html"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=0vhh139v06dbdnvk0bm0mg32k0"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Chocolay Township",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search/label/Chocolay%20Township"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Five White Sphere UFOs Appear And Move Over Chocolay Township , Michigan , Dec 20 , 2026 , UAP Sighting News . VIDEO !!! ",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/2026/12/five-white-sphere-ufos-appear-and-move.html"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Michigan",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search/label/Michigan"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : acorn UFO",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search/label/acorn%20UFO"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily : Medellin",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search/label/Medellin"
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3794\r Issue Time: 2026 Dec 27 0723 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "neo",
@@ -123,13 +69,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T19:57:46.622622Z",
-      "score": 15.7,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.7
-    },
     {
       "ts": "2026-08-23T20:21:11.294578Z",
       "score": 19.8,
@@ -4826,6 +4765,13 @@
       "band": "NOTHINGBURGER",
       "i": 0,
       "live": 6.6
+    },
+    {
+      "ts": "2026-12-27T12:06:23.806641Z",
+      "score": 12.0,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 6.4
     }
   ],
   "sources": [
