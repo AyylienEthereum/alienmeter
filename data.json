@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T00:03:50.173055Z",
-  "score": 11.9,
+  "generated_at": "2026-12-27T05:39:05.562246Z",
+  "score": 12.2,
   "band": {
     "name": "NOTHINGBURGER",
     "flavor": "boringly terrestrial",
@@ -10,8 +10,8 @@
     "min": 0
   },
   "deltas": {
-    "d1h": -1.3,
-    "d24h": -2.6,
+    "d1h": -1.6,
+    "d24h": -6.4,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -21,9 +21,9 @@
     "solar_flares": 2.5,
     "asteroid_approach": 0.8,
     "search_interest": 0.0,
-    "space_weather_alerts": 1.2,
+    "space_weather_alerts": 0.0,
     "seismic": 0.0,
-    "alien_variance": 1.7
+    "alien_variance": 3.3
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,16 @@
     "day": 196,
     "date": "27.12.2026",
     "declassified": "27.12.26",
-    "generated_utc": "00:03",
+    "generated_utc": "05:39",
     "top_drivers": [
-      "US Forecast",
-      "NOAA space-weather alerts active: 1",
+      "UFO Sightings Daily",
       "NEO (2020 AF2) passing Earth at 44.8 lunar distances"
     ],
     "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 6.2,
+    "live_signal": 6.6,
     "baseline_recent": 13.6,
     "score_gain": 1.3,
     "kp": null,
@@ -50,41 +49,71 @@
     "asteroid_name": "(2020 AF2)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -18.310298635133606,
+    "wiki_spike_pct": -12.534337964053059,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 1
+    "swpc_alerts_24h": 0
   },
   "ticker": [
     {
       "type": "news",
-      "text": "US Forecast",
-      "source": "leadertelegram.com",
-      "url": "http://www.leadertelegram.com/news/nation-world/us-forecast/article_0bbdad31-8d9d-535a-ae55-0a655545ed5c.html"
+      "text": "UFO Sightings Daily",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-24T19:12:00-07:00&max-results=10"
+    },
+    {
+      "type": "news",
+      "text": "\u5165\u95e8\u6cb9\u70df\u673a\u907f\u5751\u6307\u5357 \uff1a \u76d8\u70b9\u9884\u7b972000\u5143\u4ef7\u4f4d\u54ea\u6b3e\u66f4\u9002\u5408\u65e5\u5e38\u7092\u83dc - \u70ed\u70b9\u8d44\u8baf - ITBear\u79d1\u6280\u8d44\u8baf",
+      "source": "itbear.com.cn",
+      "url": "https://www.itbear.com.cn/html/2026-12/1645164.html"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Michigan UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Michigan%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Acorn - Shaped UFO Moves Slowly And Steadily Over Medell\u00edn , Colombia , Dec 8 , 2026 , UAP Sighting News . VIDEO !!! ",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/2026/12/acorn-shaped-ufo-moves-slowly-and.html"
     },
     {
       "type": "news",
       "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
       "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=digdmu0nts5q027j95vqi14rc4"
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=0vhh139v06dbdnvk0bm0mg32k0"
     },
     {
       "type": "news",
-      "text": "Inside Dido life now amid  comeback  rumours as she celebrates 55th birthday",
-      "source": "dailystar.co.uk",
-      "url": "https://www.dailystar.co.uk/showbiz/inside-didos-life-now-amid-37988255"
+      "text": "UFO Sightings Daily : Chocolay Township",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Chocolay%20Township"
     },
     {
       "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=vc0eol34iiihjf9542cpf68ed1"
+      "text": "UFO Sightings Daily : Five White Sphere UFOs Appear And Move Over Chocolay Township , Michigan , Dec 20 , 2026 , UAP Sighting News . VIDEO !!! ",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/2026/12/five-white-sphere-ufos-appear-and-move.html"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3793\r Issue Time: 2026 Dec 26 0501 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+      "type": "news",
+      "text": "UFO Sightings Daily : Michigan",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Michigan"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : acorn UFO",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/acorn%20UFO"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Medellin",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Medellin"
     },
     {
       "type": "neo",
@@ -94,13 +123,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T19:44:23.613014Z",
-      "score": 15.5,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.5
-    },
     {
       "ts": "2026-08-23T19:57:46.622622Z",
       "score": 15.7,
@@ -4797,6 +4819,13 @@
       "band": "NOTHINGBURGER",
       "i": 0,
       "live": 6.2
+    },
+    {
+      "ts": "2026-12-27T05:39:05.486858Z",
+      "score": 12.2,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 6.6
     }
   ],
   "sources": [
