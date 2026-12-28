@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T02:08:57.741166Z",
-  "score": 15.3,
+  "generated_at": "2026-12-28T09:45:34.584134Z",
+  "score": 14.6,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
-    "index": 1,
-    "color": "#5DD49C",
+    "name": "NOTHINGBURGER",
+    "flavor": "the aliens are sleeping",
+    "index": 0,
+    "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
-    "min": 15
+    "min": 0
   },
   "deltas": {
-    "d1h": 3.1,
+    "d1h": 2.6,
     "d24h": 0.0,
     "peak90": 64.4
   },
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 2.3
+    "alien_variance": 1.4
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,16 +31,16 @@
     "day": 197,
     "date": "28.12.2026",
     "declassified": "28.12.26",
-    "generated_utc": "02:08",
+    "generated_utc": "09:45",
     "top_drivers": [
       "NOAA space-weather alerts active: 1",
       "NEO 5693 (1993 EA) passing Earth at 20.6 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 10.7,
+    "live_signal": 9.8,
     "baseline_recent": 13.4,
     "score_gain": 1.3,
     "kp": null,
@@ -49,7 +49,7 @@
     "asteroid_name": "5693 (1993 EA)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -12.441682154874865,
+    "wiki_spike_pct": -6.080864291687927,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
@@ -57,7 +57,7 @@
   "ticker": [
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3794\r Issue Time: 2026 Dec 27 0723 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3795\r Issue Time: 2026 Dec 28 0507 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -69,13 +69,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T21:38:47.530056Z",
-      "score": 13.9,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 7.4
-    },
     {
       "ts": "2026-08-23T21:56:41.864168Z",
       "score": 13.5,
@@ -4772,6 +4765,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 10.7
+    },
+    {
+      "ts": "2026-12-28T09:45:34.497175Z",
+      "score": 14.6,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 9.8
     }
   ],
   "sources": [
