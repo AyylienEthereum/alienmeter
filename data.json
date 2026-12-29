@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T20:21:56.071131Z",
-  "score": 16.6,
+  "generated_at": "2026-12-29T03:07:18.653740Z",
+  "score": 14.3,
   "band": {
-    "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
-    "index": 1,
-    "color": "#5DD49C",
+    "name": "NOTHINGBURGER",
+    "flavor": "all quiet",
+    "index": 0,
+    "color": "#00FF94",
     "emoji": "\ud83d\udfe2",
-    "min": 15
+    "min": 0
   },
   "deltas": {
-    "d1h": 3.8,
-    "d24h": 1.9,
+    "d1h": 1.4,
+    "d24h": -23.5,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,33 +23,33 @@
     "search_interest": 0.0,
     "space_weather_alerts": 1.2,
     "seismic": 0.0,
-    "alien_variance": 3.9
+    "alien_variance": 0.9
   },
   "sightings_total": 44000,
   "daily_report": {
-    "number": 197,
-    "day": 197,
-    "date": "28.12.2026",
-    "declassified": "28.12.26",
-    "generated_utc": "20:21",
+    "number": 198,
+    "day": 198,
+    "date": "29.12.2026",
+    "declassified": "29.12.26",
+    "generated_utc": "03:07",
     "top_drivers": [
       "NOAA space-weather alerts active: 1",
       "NEO 5693 (1993 EA) passing Earth at 20.6 lunar distances"
     ],
-    "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
+    "assessment": "All quiet on the extraterrestrial front. Sensors nominal, skies boring, aliens presumably asleep.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 12.3,
-    "baseline_recent": 13.4,
+    "live_signal": 9.3,
+    "baseline_recent": 13.5,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 20.6443057772,
     "asteroid_name": "5693 (1993 EA)",
-    "gdelt_spike_pct": -82.13763762138286,
+    "gdelt_spike_pct": -82.2380106571936,
     "x_last_hour": 0,
-    "wiki_spike_pct": -6.080864291687927,
+    "wiki_spike_pct": -5.515535022224167,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 1
@@ -69,13 +69,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-23T22:16:58.647435Z",
-      "score": 15.1,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.0
-    },
     {
       "ts": "2026-08-23T22:46:16.274477Z",
       "score": 28.5,
@@ -4772,6 +4765,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 12.3
+    },
+    {
+      "ts": "2026-12-29T03:07:18.594130Z",
+      "score": 14.3,
+      "band": "NOTHINGBURGER",
+      "i": 0,
+      "live": 9.3
     }
   ],
   "sources": [
