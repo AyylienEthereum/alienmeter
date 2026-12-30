@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T04:34:48.431485Z",
-  "score": 18.3,
+  "generated_at": "2026-12-30T12:17:55.055445Z",
+  "score": 18.5,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "probably venus",
+    "flavor": "weather balloon energy",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 4.0,
-    "d24h": 0.2,
+    "d1h": 0.4,
+    "d24h": -14.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 1.2
+    "alien_variance": 1.4
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,17 @@
     "day": 199,
     "date": "30.12.2026",
     "declassified": "30.12.26",
-    "generated_utc": "04:34",
+    "generated_utc": "12:17",
     "top_drivers": [
-      "NOAA space-weather alerts active: 8",
+      "NOAA space-weather alerts active: 6",
       "NEO 5693 (1993 EA) passing Earth at 20.6 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 14.4,
-    "baseline_recent": 13.6,
+    "live_signal": 14.6,
+    "baseline_recent": 13.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -52,9 +52,15 @@
     "wiki_spike_pct": -11.66746910608249,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 8
+    "swpc_alerts_24h": 6
   },
   "ticker": [
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5476\r Issue Time: 2026 Dec 30 1023 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1538\r Issue Time: 2026 Dec 30 0241 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2026",
@@ -68,12 +74,6 @@
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WATA20\r Serial Number: 1148\r Issue Time: 2026 Dec 29 2211 UTC\r \r WATCH: Geomagnetic Storm Category G1 Predicted ",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
       "type": "neo",
       "text": "NEO 5693 (1993 EA) passing at 20.64 LD (~2618m, 17.2 km/s) \u2014 PHA",
       "source": "NASA NeoWs",
@@ -81,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T00:58:12.732118Z",
-      "score": 13.4,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 6.8
-    },
     {
       "ts": "2026-08-24T02:22:52.066727Z",
       "score": 12.9,
@@ -4784,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 14.4
+    },
+    {
+      "ts": "2026-12-30T12:17:54.996725Z",
+      "score": 18.5,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 14.6
     }
   ],
   "sources": [
