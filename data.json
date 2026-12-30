@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T12:17:55.055445Z",
-  "score": 18.5,
+  "generated_at": "2026-12-30T19:48:22.049717Z",
+  "score": 17.9,
   "band": {
     "name": "PROBABLY SWAMP GAS",
     "flavor": "weather balloon energy",
@@ -10,8 +10,8 @@
     "min": 15
   },
   "deltas": {
-    "d1h": 0.4,
-    "d24h": -14.2,
+    "d1h": 2.1,
+    "d24h": -3.4,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 1.4
+    "alien_variance": 0.7
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,17 +31,18 @@
     "day": 199,
     "date": "30.12.2026",
     "declassified": "30.12.26",
-    "generated_utc": "12:17",
+    "generated_utc": "19:48",
     "top_drivers": [
-      "NOAA space-weather alerts active: 6",
+      "UFO Sightings Daily : computer chip",
+      "NOAA space-weather alerts active: 10",
       "NEO 5693 (1993 EA) passing Earth at 20.6 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 14.6,
-    "baseline_recent": 13.7,
+    "live_signal": 13.9,
+    "baseline_recent": 13.6,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
@@ -52,24 +53,84 @@
     "wiki_spike_pct": -11.66746910608249,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 6
+    "swpc_alerts_24h": 10
   },
   "ticker": [
     {
+      "type": "news",
+      "text": "UFO Sightings Daily : computer chip",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/computer%20chip"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Chualar",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Chualar"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : alien warning",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/alien%20warning"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Crop circle",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Crop%20circle"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-27T15:21:00-07:00&max-results=10"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Alien Crop Circle Shaped Like A Computer Chip Is A Warning About AI , Chualar , California , Dec 30 , 2013 UAP Sighting News . ",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/2026/12/alien-crop-circle-shaped-like-computer.html"
+    },
+    {
+      "type": "news",
+      "text": "Graded - Placed Cassiar Seeks First Stakes Win in Rampart",
+      "source": "bloodhorse.com",
+      "url": "https://www.bloodhorse.com/horse-racing/articles/296841/graded-placed-cassiar-seeks-first-stakes-win-in-rampart"
+    },
+    {
+      "type": "news",
+      "text": "GOP Congressman Hires UFO Adviser Claiming Levitating Eggs and Rodent Injections , Experts Raise Alarms",
+      "source": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/gop-congressman-hires-ufo-adviser-claiming-levitating-eggs-rodent-injections-experts-raise-alarms-1841939"
+    },
+    {
+      "type": "news",
+      "text": "Italien 2027 : F\u00fcr diese Sehensw\u00fcrdigkeiten steigen die Preise",
+      "source": "20min.ch",
+      "url": "https://www.20min.ch/story/italien-2027-fuer-diese-sehenswuerdigkeiten-steigen-die-preise-103694091"
+    },
+    {
+      "type": "news",
+      "text": "AirPods , Apple Watch , and iPhone Charging in One Place for Less as Anker MagGo UFO MagSafe Charger Hits Record Low",
+      "source": "kotaku.com",
+      "url": "https://kotaku.com/airpods-apple-watch-and-iphone-charging-in-one-place-for-less-as-ankers-maggo-ufo-magsafe-charging-station-hits-record-low-2001014430"
+    },
+    {
       "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5476\r Issue Time: 2026 Dec 30 1023 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
+      "text": "Space Weather Message Code: ALTK04\r Serial Number: 2705\r Issue Time: 2026 Dec 30 1802 UTC\r \r ALERT: Geomagnetic K-index of 4  Threshold Reac",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1538\r Issue Time: 2026 Dec 30 0241 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2026",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3796\r Issue Time: 2026 Dec 30 1701 UTC\r \r ALERT: Electron 2MeV Integral Flux exceeded 1,0",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
       "type": "swpc",
-      "text": "Space Weather Message Code: WARK05\r Serial Number: 2283\r Issue Time: 2026 Dec 30 0122 UTC\r \r WARNING: Geomagnetic K-index of 5 expected  Val",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5477\r Issue Time: 2026 Dec 30 1700 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -81,13 +142,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T02:22:52.066727Z",
-      "score": 12.9,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 6.2
-    },
     {
       "ts": "2026-08-24T03:31:04.288166Z",
       "score": 14.4,
@@ -4784,6 +4838,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 14.6
+    },
+    {
+      "ts": "2026-12-30T19:48:21.998179Z",
+      "score": 17.9,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 13.9
     }
   ],
   "sources": [
