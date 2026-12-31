@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T07:37:34.149015Z",
-  "score": 19.7,
+  "generated_at": "2026-12-31T15:45:39.942848Z",
+  "score": 17.6,
   "band": {
     "name": "PROBABLY SWAMP GAS",
     "flavor": "nothing to see here",
@@ -10,8 +10,8 @@
     "min": 15
   },
   "deltas": {
-    "d1h": 1.4,
-    "d24h": -2.3,
+    "d1h": -0.9,
+    "d24h": -1.2,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 3.0
+    "alien_variance": 0.2
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,7 +31,7 @@
     "day": 200,
     "date": "31.12.2026",
     "declassified": "31.12.26",
-    "generated_utc": "07:37",
+    "generated_utc": "15:45",
     "top_drivers": [
       "NOAA space-weather alerts active: 9",
       "NEO (2019 YP3) passing Earth at 20.4 lunar distances"
@@ -40,14 +40,14 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 16.2,
+    "live_signal": 13.4,
     "baseline_recent": 13.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 20.3982639385,
     "asteroid_name": "(2019 YP3)",
-    "gdelt_spike_pct": -77.20675196215461,
+    "gdelt_spike_pct": null,
     "x_last_hour": 0,
     "wiki_spike_pct": -5.706592265766938,
     "earthquakes_24h": 0,
@@ -57,19 +57,19 @@
   "ticker": [
     {
       "type": "swpc",
+      "text": "Space Weather Message Code: WARK04\r Serial Number: 5479\r Issue Time: 2026 Dec 31 1203 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3797\r Issue Time: 2026 Dec 31 1200 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
+    {
+      "type": "swpc",
       "text": "Space Weather Message Code: WARK04\r Serial Number: 5478\r Issue Time: 2026 Dec 30 2222 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1540\r Issue Time: 2026 Dec 30 2125 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2026",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
-      "type": "swpc",
-      "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1540\r Issue Time: 2026 Dec 30 2116 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2026",
       "source": "NOAA SWPC",
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
@@ -81,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T05:10:48.991166Z",
-      "score": 14.7,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 8.5
-    },
     {
       "ts": "2026-08-24T05:52:14.494516Z",
       "score": 13.8,
@@ -4784,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 16.2
+    },
+    {
+      "ts": "2026-12-31T15:45:39.862297Z",
+      "score": 17.6,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 13.4
     }
   ],
   "sources": [
