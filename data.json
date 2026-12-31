@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T00:48:50.713411Z",
-  "score": 20.4,
+  "generated_at": "2026-12-31T07:37:34.149015Z",
+  "score": 19.7,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 0.2,
-    "d24h": 0.5,
+    "d1h": 1.4,
+    "d24h": -2.3,
     "peak90": 64.4
   },
   "contributing_factors": {
@@ -23,7 +23,7 @@
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 3.8
+    "alien_variance": 3.0
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,91 +31,30 @@
     "day": 200,
     "date": "31.12.2026",
     "declassified": "31.12.26",
-    "generated_utc": "00:48",
+    "generated_utc": "07:37",
     "top_drivers": [
-      "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "NOAA space-weather alerts active: 11",
+      "NOAA space-weather alerts active: 9",
       "NEO (2019 YP3) passing Earth at 20.4 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 17.0,
-    "baseline_recent": 13.6,
+    "live_signal": 16.2,
+    "baseline_recent": 13.7,
     "score_gain": 1.3,
     "kp": null,
     "xray_class": "B",
     "closest_asteroid_ld": 20.3982639385,
     "asteroid_name": "(2019 YP3)",
-    "gdelt_spike_pct": null,
+    "gdelt_spike_pct": -77.20675196215461,
     "x_last_hour": 0,
-    "wiki_spike_pct": -11.047703967900132,
+    "wiki_spike_pct": -5.706592265766938,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 11
+    "swpc_alerts_24h": 9
   },
   "ticker": [
-    {
-      "type": "news",
-      "text": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "source": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html"
-    },
-    {
-      "type": "news",
-      "text": "US Forecast",
-      "source": "leadertelegram.com",
-      "url": "http://www.leadertelegram.com/news/nation-world/us-forecast/article_4c4562ef-8be8-5d22-a056-95d4d6c71b13.html"
-    },
-    {
-      "type": "news",
-      "text": "New Mexico program aims to help families with grief and loss",
-      "source": "kob.com",
-      "url": "https://www.kob.com/new-mexico/new-mexico-program-aims-to-help-families-with-grief-and-loss/"
-    },
-    {
-      "type": "news",
-      "text": "Southside coach accused of being on bus when sexual assault occurred no longer in district online staff directory",
-      "source": "nwaonline.com",
-      "url": "https://www.nwaonline.com/news/2026/dec/30/southside-coach-accused-of-being-bus-when-sexual/"
-    },
-    {
-      "type": "news",
-      "text": "Southside coach accused of being on bus when sexual assault occurred no longer in district online staff directory | The Arkansas Democrat - Gazette",
-      "source": "arkansasonline.com",
-      "url": "https://www.arkansasonline.com/news/2026/dec/30/southside-coach-accused-of-being-bus-when-sexual/"
-    },
-    {
-      "type": "news",
-      "text": "UFO Files in 2027 : Will a Democrat - Led Congress Help Uncover America Long - Held UFO Secrets ? ",
-      "source": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/ufo-files-2027-democrat-led-congress-1842030"
-    },
-    {
-      "type": "news",
-      "text": "Local News : Wednesday , December 30 , 2026 \u2013 Silver City Radio",
-      "source": "silvercityradio.com",
-      "url": "https://silvercityradio.com/local-news-wednesday-december-30-2026/"
-    },
-    {
-      "type": "news",
-      "text": "Retrospectiva : Artes\u00e3o estaciona nave espacial e vira febre com com\u00e9rcio de extraterrestres em Santo Andr\u00e9 - 30 / 12 / 2026",
-      "source": "dgabc.com.br",
-      "url": "https://www.dgabc.com.br/Noticia/4376496/retrospectiva-artesao-estaciona-nave-espacial-e-vira-febre-com-comercio-de-extraterrestres-em-santo-andre"
-    },
-    {
-      "type": "news",
-      "text": "Prazo para pagar taxas de licenciamento em Teresina termina nesta quarta ( 30 ); veja valores",
-      "source": "portalodia.com",
-      "url": "https://portalodia.com/noticias/geral/prazo-para-pagar-taxas-de-licenciamento-em-teresina-termina-nesta-quarta-30-veja-valores-600005579.html"
-    },
-    {
-      "type": "news",
-      "text": "Scientists Find Possible Explanation For The Mummy Curse",
-      "source": "brobible.com",
-      "url": "https://brobible.com/culture/article/scientists-explain-legendary-mummy-curse-mystery/"
-    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: WARK04\r Serial Number: 5478\r Issue Time: 2026 Dec 30 2222 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
@@ -142,13 +81,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T04:23:44.604821Z",
-      "score": 15.5,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.5
-    },
     {
       "ts": "2026-08-24T05:10:48.991166Z",
       "score": 14.7,
@@ -4845,6 +4777,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 17.0
+    },
+    {
+      "ts": "2026-12-31T07:37:34.063184Z",
+      "score": 19.7,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 16.2
     }
   ],
   "sources": [
