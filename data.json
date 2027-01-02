@@ -1,29 +1,29 @@
 {
-  "generated_at": "2027-01-02T10:16:17.485823Z",
-  "score": 19.7,
+  "generated_at": "2027-01-02T16:59:52.826714Z",
+  "score": 18.5,
   "band": {
     "name": "PROBABLY SWAMP GAS",
-    "flavor": "weather balloon energy",
+    "flavor": "nothing to see here",
     "index": 1,
     "color": "#5DD49C",
     "emoji": "\ud83d\udfe2",
     "min": 15
   },
   "deltas": {
-    "d1h": 0.2,
-    "d24h": -2.9,
+    "d1h": -2.5,
+    "d24h": -0.3,
     "peak90": 64.4
   },
   "contributing_factors": {
     "news_velocity": 0.0,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
-    "solar_flares": 5.0,
+    "solar_flares": 2.5,
     "asteroid_approach": 4.8,
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 0.4
+    "alien_variance": 1.4
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,31 +31,79 @@
     "day": 202,
     "date": "02.01.2027",
     "declassified": "02.01.27",
-    "generated_utc": "10:16",
+    "generated_utc": "16:59",
     "top_drivers": [
       "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "NOAA space-weather alerts active: 6",
+      "NOAA space-weather alerts active: 5",
       "NEO (2019 AY3) passing Earth at 19.9 lunar distances"
     ],
     "assessment": "Background activity only. The occasional weather balloon, the odd swamp gas event. Nothing the cattle need worry about.",
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 16.2,
+    "live_signal": 14.7,
     "baseline_recent": 13.5,
     "score_gain": 1.3,
     "kp": null,
-    "xray_class": "C",
+    "xray_class": "B",
     "closest_asteroid_ld": 19.8682143668,
     "asteroid_name": "(2019 AY3)",
-    "gdelt_spike_pct": null,
+    "gdelt_spike_pct": -75.25326734204624,
     "x_last_hour": 0,
     "wiki_spike_pct": -1.1518531964751193,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
-    "swpc_alerts_24h": 6
+    "swpc_alerts_24h": 5
   },
   "ticker": [
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=bl98gffm8t9jnuja5ungfm1154"
+    },
+    {
+      "type": "news",
+      "text": "  Mathematically Impossible  We Are Alone : Steven Spielberg 2023 Alien Theory Resurfaces Online",
+      "source": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/mathematically-impossible-we-are-alone-steven-spielbergs-2023-alien-theory-resurfaces-online-1842427"
+    },
+    {
+      "type": "news",
+      "text": "\u041b\u0438\u044f\u043d\u0430 \u041f\u0430\u043d\u0434\u0435\u043b\u0438\u0435\u0432\u0430 : \u0414\u0432\u0435 \u0441\u0430 \u043d\u043e\u0432\u043e\u0433\u043e\u0434\u0438\u0448\u043d\u0438\u0442\u0435 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u0438 , \u043a\u043e\u0438\u0442\u043e \u0437\u0430\u0432\u0438\u043d\u0430\u0433\u0438 \u043f\u043e\u043c\u043d\u044f \u0438 \u043a\u043e\u0438\u0442\u043e \u0441\u0430 \u0431\u0438\u0441\u0435\u0440\u0438 \u043d\u0430 \u0444\u043e\u043d\u0430 \u043d\u0430 \u0431\u0435\u0437\u043a\u0440\u0430\u0439\u043d\u0438\u0442\u0435 \u043e\u043f\u0438\u0442\u0438 \u0437\u0430 \u043d\u0435\u0449\u043e \u043d\u043e\u0432\u043e \u0438 \u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u043d\u043e \u1409 \u041d\u043e\u0432\u0438\u043d\u0438 \u043e\u0442 Fakti . bg - \u041c\u043d\u0435\u043d\u0438\u044f",
+      "source": "fakti.bg",
+      "url": "https://fakti.bg/mnenia/1116662-liana-pandelieva-dve-sa-novogodishnite-programi-koito-zavinagi-pomna-i-koito-sa-biseri-na-fona-na-bezkrainite-opiti-za-neshto-novo-i-orig"
+    },
+    {
+      "type": "news",
+      "text": " \u00ab \u041e\u0442\u043a\u0440\u044b\u043b\u0441\u044f \u043b\u044e\u043a , \u043f\u043e\u044f\u0432\u0438\u043b\u043e\u0441\u044c \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u043e \u0441 \u0442\u0440\u0435\u043c\u044f \u0433\u043b\u0430\u0437\u0430\u043c\u0438 \u00bb. \u041a\u0430\u043a \u0438\u043d\u043e\u043f\u043b\u0430\u043d\u0435\u0442\u044f\u043d\u0435 \u0432 \u0421\u0421\u0421\u0420 \u043f\u0440\u0438\u043b\u0435\u0442\u0430\u043b\u0438 : \u044d\u0442\u043e\u0442 \u0432\u0438\u0437\u0438\u0442 \u043e\u0431\u0441\u0443\u0436\u0434\u0430\u043b \u0432\u0435\u0441\u044c \u043c\u0438\u0440 - 2 \u044f\u043d\u0432\u0430\u0440\u044f 2027",
+      "source": "161.ru",
+      "url": "https://161.ru/text/entertainment/2027/01/02/76868865/"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily : Taoyuan Airport",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search/label/Taoyuan%20Airport"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=k2d7dlv9ult1ourc1s1o3fr887"
+    },
+    {
+      "type": "news",
+      "text": "  You Can See Everything  \u00a0 :  Ce nest pas un documentaire , mais un objet filmique un peu ovni  ",
+      "source": "telerama.fr",
+      "url": "https://www.telerama.fr/cinema/you-can-see-everything-ce-n-est-pas-un-documentaire-mais-un-objet-filmique-un-peu-ovni-7034574.php"
+    },
+    {
+      "type": "news",
+      "text": "\u5317\u6d77\u51b0\u573a\u5f00\u4e86 \uff01 \u65f6\u9694\u5341\u4f59\u5e74 \uff0c \u767d\u5854\u4e0b\u6f2a\u6f9c\u5802\u524d\u53c8\u80fd\u5750\u51b0\u8f66\u4e86 \u2026\u2026 \u5317\u4eac39\u5bb6\u516c\u56ed\u51b0\u96ea\u70b9\u4f4d\u5143\u65e6\u4e0a\u65b0 \uff0c \u653b\u7565\u2192",
+      "source": "163.com",
+      "url": "https://www.163.com/dy/article/LFLMEM3L0514AM4I.html"
+    },
     {
       "type": "news",
       "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
@@ -67,54 +115,6 @@
       "text": "27 weird , wicked and worthy facts about Southchurch Hall",
       "source": "echo-news.co.uk",
       "url": "https://www.echo-news.co.uk/news/26856062.27-weird-wicked-worthy-facts-southchurch-hall/"
-    },
-    {
-      "type": "news",
-      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
-      "source": "funkytaurusmedia.com",
-      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=1rtgeagvh4atqm4g740aktpsi2"
-    },
-    {
-      "type": "news",
-      "text": "R\u00c9CIT . Pr\u00e8s de 45 ans apr\u00e8s , le myst\u00e8re reste entier : un ouvrier voit un objet se poser dans son jardin de Trans - en - Provence , des traces troublantes d\u00e9couvertes au sol",
-      "source": "ladepeche.fr",
-      "url": "https://www.ladepeche.fr/2027/01/02/recit-pres-de-45-ans-apres-le-mystere-reste-entier-un-ouvrier-voit-un-objet-se-poser-dans-son-jardin-de-trans-en-provence-des-traces-troublantes-13708078.php"
-    },
-    {
-      "type": "news",
-      "text": "UFO Sightings Daily",
-      "source": "ufosightingsdaily.com",
-      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-30T13:19:00-07:00&max-results=10"
-    },
-    {
-      "type": "news",
-      "text": "3 Underrated Sci - Fi Movies on Netflix That Are 10 / 10 Masterpieces",
-      "source": "polygon.com",
-      "url": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/"
-    },
-    {
-      "type": "news",
-      "text": "What Hiding Inside Area 51 ? New Photos Offer Rare Glimpse Into Pentagon Black - Budget Playground",
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/military/whats-hiding-inside-area-51-new-photos-offer-rare-glimpse-pentagons-black-budget"
-    },
-    {
-      "type": "news",
-      "text": "2027\u8de8\u5e74\u665a\u4f1a\u6536\u5b98 \uff1a 3\u4eba\u96f6\u5dee\u8bc4 \uff0c \u53ea\u6709\u5979\u88ab\u9a82\u60e8",
-      "source": "wenxuecity.com",
-      "url": "https://www.wenxuecity.com/news/2027/01/01/ent-297264.html"
-    },
-    {
-      "type": "news",
-      "text": "Ovnis y pruebas nucleares : 85 a\u00f1os de vigilancia seg\u00fan un estudio",
-      "source": "que.es",
-      "url": "https://www.que.es/2027/01/01/ovnis-pruebas-nucleares-85-anos/"
-    },
-    {
-      "type": "news",
-      "text": "Investing in America Space Industry",
-      "source": "livetradingnews.com",
-      "url": "https://www.livetradingnews.com/investing-in-americas-space-industry"
     },
     {
       "type": "swpc",
@@ -142,13 +142,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T11:21:42.065497Z",
-      "score": 14.9,
-      "band": "NOTHINGBURGER",
-      "i": 0,
-      "live": 8.9
-    },
     {
       "ts": "2026-08-24T11:52:44.720554Z",
       "score": 15.1,
@@ -4845,6 +4838,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 16.2
+    },
+    {
+      "ts": "2027-01-02T16:59:52.759011Z",
+      "score": 18.5,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 14.7
     }
   ],
   "sources": [
