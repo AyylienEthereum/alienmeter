@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:02:39.936387Z",
-  "score": 17.5,
+  "generated_at": "2027-01-02T10:16:17.485823Z",
+  "score": 19.7,
   "band": {
     "name": "PROBABLY SWAMP GAS",
     "flavor": "weather balloon energy",
@@ -10,20 +10,20 @@
     "min": 15
   },
   "deltas": {
-    "d1h": -1.6,
-    "d24h": -0.8,
+    "d1h": 0.2,
+    "d24h": -2.9,
     "peak90": 64.4
   },
   "contributing_factors": {
     "news_velocity": 0.0,
     "social_chatter": 0.0,
     "geomagnetic": 0.0,
-    "solar_flares": 2.5,
+    "solar_flares": 5.0,
     "asteroid_approach": 4.8,
     "search_interest": 0.0,
     "space_weather_alerts": 6.0,
     "seismic": 0.0,
-    "alien_variance": 0.1
+    "alien_variance": 0.4
   },
   "sightings_total": 44000,
   "daily_report": {
@@ -31,8 +31,9 @@
     "day": 202,
     "date": "02.01.2027",
     "declassified": "02.01.27",
-    "generated_utc": "03:02",
+    "generated_utc": "10:16",
     "top_drivers": [
+      "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
       "NOAA space-weather alerts active: 6",
       "NEO (2019 AY3) passing Earth at 19.9 lunar distances"
     ],
@@ -40,21 +41,87 @@
     "sightings_total": 44000
   },
   "raw": {
-    "live_signal": 13.4,
+    "live_signal": 16.2,
     "baseline_recent": 13.5,
     "score_gain": 1.3,
     "kp": null,
-    "xray_class": "B",
+    "xray_class": "C",
     "closest_asteroid_ld": 19.8682143668,
     "asteroid_name": "(2019 AY3)",
     "gdelt_spike_pct": null,
     "x_last_hour": 0,
-    "wiki_spike_pct": -9.964890285215132,
+    "wiki_spike_pct": -1.1518531964751193,
     "earthquakes_24h": 0,
     "max_quake_mag_24h": 0,
     "swpc_alerts_24h": 6
   },
   "ticker": [
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=mvusun1p8rv6fsocdn855ban13"
+    },
+    {
+      "type": "news",
+      "text": "27 weird , wicked and worthy facts about Southchurch Hall",
+      "source": "echo-news.co.uk",
+      "url": "https://www.echo-news.co.uk/news/26856062.27-weird-wicked-worthy-facts-southchurch-hall/"
+    },
+    {
+      "type": "news",
+      "text": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "source": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=1rtgeagvh4atqm4g740aktpsi2"
+    },
+    {
+      "type": "news",
+      "text": "R\u00c9CIT . Pr\u00e8s de 45 ans apr\u00e8s , le myst\u00e8re reste entier : un ouvrier voit un objet se poser dans son jardin de Trans - en - Provence , des traces troublantes d\u00e9couvertes au sol",
+      "source": "ladepeche.fr",
+      "url": "https://www.ladepeche.fr/2027/01/02/recit-pres-de-45-ans-apres-le-mystere-reste-entier-un-ouvrier-voit-un-objet-se-poser-dans-son-jardin-de-trans-en-provence-des-traces-troublantes-13708078.php"
+    },
+    {
+      "type": "news",
+      "text": "UFO Sightings Daily",
+      "source": "ufosightingsdaily.com",
+      "url": "https://www.ufosightingsdaily.com/search?updated-max=2026-12-30T13:19:00-07:00&max-results=10"
+    },
+    {
+      "type": "news",
+      "text": "3 Underrated Sci - Fi Movies on Netflix That Are 10 / 10 Masterpieces",
+      "source": "polygon.com",
+      "url": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/"
+    },
+    {
+      "type": "news",
+      "text": "What Hiding Inside Area 51 ? New Photos Offer Rare Glimpse Into Pentagon Black - Budget Playground",
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/military/whats-hiding-inside-area-51-new-photos-offer-rare-glimpse-pentagons-black-budget"
+    },
+    {
+      "type": "news",
+      "text": "2027\u8de8\u5e74\u665a\u4f1a\u6536\u5b98 \uff1a 3\u4eba\u96f6\u5dee\u8bc4 \uff0c \u53ea\u6709\u5979\u88ab\u9a82\u60e8",
+      "source": "wenxuecity.com",
+      "url": "https://www.wenxuecity.com/news/2027/01/01/ent-297264.html"
+    },
+    {
+      "type": "news",
+      "text": "Ovnis y pruebas nucleares : 85 a\u00f1os de vigilancia seg\u00fan un estudio",
+      "source": "que.es",
+      "url": "https://www.que.es/2027/01/01/ovnis-pruebas-nucleares-85-anos/"
+    },
+    {
+      "type": "news",
+      "text": "Investing in America Space Industry",
+      "source": "livetradingnews.com",
+      "url": "https://www.livetradingnews.com/investing-in-americas-space-industry"
+    },
+    {
+      "type": "swpc",
+      "text": "Space Weather Message Code: ALTEF3\r Serial Number: 3799\r Issue Time: 2027 Jan 02 0500 UTC\r \r CONTINUED ALERT: Electron 2MeV Integral Flux ex",
+      "source": "NOAA SWPC",
+      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
+    },
     {
       "type": "swpc",
       "text": "Space Weather Message Code: ALTTP2\r Serial Number: 1542\r Issue Time: 2027 Jan 02 0202 UTC\r \r ALERT: Type II Radio Emission  Begin Time: 2027",
@@ -68,12 +135,6 @@
       "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
     },
     {
-      "type": "swpc",
-      "text": "Space Weather Message Code: WARK04\r Serial Number: 5483\r Issue Time: 2027 Jan 01 2333 UTC\r \r EXTENDED WARNING: Geomagnetic K-index of 4 expe",
-      "source": "NOAA SWPC",
-      "url": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard"
-    },
-    {
       "type": "neo",
       "text": "NEO (2019 AY3) passing at 19.87 LD (~102m, 20.0 km/s)",
       "source": "NASA NeoWs",
@@ -81,13 +142,6 @@
     }
   ],
   "history": [
-    {
-      "ts": "2026-08-24T10:52:28.708538Z",
-      "score": 15.2,
-      "band": "PROBABLY SWAMP GAS",
-      "i": 1,
-      "live": 9.2
-    },
     {
       "ts": "2026-08-24T11:21:42.065497Z",
       "score": 14.9,
@@ -4784,6 +4838,13 @@
       "band": "PROBABLY SWAMP GAS",
       "i": 1,
       "live": 13.4
+    },
+    {
+      "ts": "2027-01-02T10:16:17.418752Z",
+      "score": 19.7,
+      "band": "PROBABLY SWAMP GAS",
+      "i": 1,
+      "live": 16.2
     }
   ],
   "sources": [
